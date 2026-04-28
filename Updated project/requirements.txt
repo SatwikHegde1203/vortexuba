@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+pyod
+river
+networkx
+streamlit
+plotly
+matplotlib
+faker
+shap
+pyyaml
+joblib

@@ -1,0 +1,24 @@
+random_seed: 42
+num_employees: 200
+num_days: 30
+models_dir: models
+data_path: data/employee_logs.csv
+sqlite_path: data/insider_threat.db
+anomaly_threshold_quantile: 0.9
+correlation_window_hours: 8
+launch_dashboard: false
+role_criticality:
+  Intern: 0.8
+  Analyst: 1.0
+  Engineer: 1.1
+  Manager: 1.2
+  Admin: 1.4
+sensitivity_weight:
+  low: 0.9
+  medium: 1.1
+  high: 1.3
+  critical: 1.5
+risk_levels:
+  low: 30
+  medium: 60
+  high: 80

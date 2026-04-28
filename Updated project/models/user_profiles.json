@@ -1,0 +1,3622 @@
+{
+  "U001": {
+    "average_login_hour": 11.066362053959965,
+    "login_deviation": 2.8146673120229413,
+    "normal_devices": [
+      "D-7650",
+      "D-8010",
+      "D-9210",
+      "D-9211",
+      "D-9607",
+      "D-9684",
+      "D-9735",
+      "D-9873",
+      "D-9949",
+      "D-9978"
+    ],
+    "normal_ip_prefixes": [
+      "10.210.136"
+    ],
+    "average_data_usage": 37.53992167101828
+  },
+  "U002": {
+    "average_login_hour": 10.356889438943895,
+    "login_deviation": 3.2156980116328464,
+    "normal_devices": [
+      "D-8688",
+      "D-9109",
+      "D-9244",
+      "D-9323",
+      "D-9382",
+      "D-9589"
+    ],
+    "normal_ip_prefixes": [
+      "10.198.254",
+      "10.8.70"
+    ],
+    "average_data_usage": 44.36992574257425
+  },
+  "U003": {
+    "average_login_hour": 11.46949838187702,
+    "login_deviation": 2.5102216671379645,
+    "normal_devices": [
+      "D-5642",
+      "D-9008",
+      "D-9127",
+      "D-9283",
+      "D-9995"
+    ],
+    "normal_ip_prefixes": [
+      "10.230.148",
+      "10.251.147"
+    ],
+    "average_data_usage": 48.34936893203883
+  },
+  "U004": {
+    "average_login_hour": 11.635307017543859,
+    "login_deviation": 2.5670140812557714,
+    "normal_devices": [
+      "D-3085",
+      "D-4490",
+      "D-9014",
+      "D-9212",
+      "D-9403",
+      "D-9660",
+      "D-9789",
+      "D-9961"
+    ],
+    "normal_ip_prefixes": [
+      "10.15.71",
+      "10.202.116"
+    ],
+    "average_data_usage": 44.952657894736845
+  },
+  "U005": {
+    "average_login_hour": 11.343211382113822,
+    "login_deviation": 2.320239341661709,
+    "normal_devices": [
+      "D-6050",
+      "D-6799",
+      "D-9171",
+      "D-9394",
+      "D-9402",
+      "D-9621"
+    ],
+    "normal_ip_prefixes": [
+      "10.47.82",
+      "10.57.12"
+    ],
+    "average_data_usage": 40.81031707317074
+  },
+  "U006": {
+    "average_login_hour": 11.5213300892133,
+    "login_deviation": 2.4906376353443322,
+    "normal_devices": [
+      "D-4723",
+      "D-7488",
+      "D-9140",
+      "D-9443",
+      "D-9587",
+      "D-9688",
+      "D-9758",
+      "D-9935",
+      "D-9990"
+    ],
+    "normal_ip_prefixes": [
+      "10.155.127",
+      "10.248.137"
+    ],
+    "average_data_usage": 38.94844282238443
+  },
+  "U007": {
+    "average_login_hour": 10.762510822510823,
+    "login_deviation": 2.9941883397987294,
+    "normal_devices": [
+      "D-9014",
+      "D-9279",
+      "D-9314",
+      "D-9409",
+      "D-9448",
+      "D-9461",
+      "D-9607",
+      "D-9704",
+      "D-9920",
+      "D-9983"
+    ],
+    "normal_ip_prefixes": [
+      "10.193.81",
+      "10.20.43"
+    ],
+    "average_data_usage": 38.276155844155845
+  },
+  "U008": {
+    "average_login_hour": 11.105265151515153,
+    "login_deviation": 2.8580043044077135,
+    "normal_devices": [
+      "D-9108",
+      "D-9119",
+      "D-9158",
+      "D-9204",
+      "D-9393",
+      "D-9610",
+      "D-9684",
+      "D-9687",
+      "D-9707"
+    ],
+    "normal_ip_prefixes": [
+      "10.77.14"
+    ],
+    "average_data_usage": 35.839681818181816
+  },
+  "U009": {
+    "average_login_hour": 10.801029295328583,
+    "login_deviation": 2.8723747139017877,
+    "normal_devices": [
+      "D-5015",
+      "D-8507",
+      "D-9215",
+      "D-9255",
+      "D-9355",
+      "D-9402",
+      "D-9749"
+    ],
+    "normal_ip_prefixes": [
+      "10.142.147",
+      "10.156.119"
+    ],
+    "average_data_usage": 42.255415676959615
+  },
+  "U010": {
+    "average_login_hour": 11.501518784972022,
+    "login_deviation": 2.452245397926263,
+    "normal_devices": [
+      "D-1879",
+      "D-9031",
+      "D-9238",
+      "D-9319",
+      "D-9347",
+      "D-9398",
+      "D-9450",
+      "D-9475",
+      "D-9519",
+      "D-9640",
+      "D-9693",
+      "D-9794",
+      "D-9809",
+      "D-9817",
+      "D-9953",
+      "D-9962"
+    ],
+    "normal_ip_prefixes": [
+      "10.19.242"
+    ],
+    "average_data_usage": 41.38395683453238
+  },
+  "U011": {
+    "average_login_hour": 10.999000799360513,
+    "login_deviation": 2.680637073075353,
+    "normal_devices": [
+      "D-3746",
+      "D-8186",
+      "D-9120",
+      "D-9162",
+      "D-9341",
+      "D-9465",
+      "D-9893",
+      "D-9963"
+    ],
+    "normal_ip_prefixes": [
+      "10.8.243"
+    ],
+    "average_data_usage": 40.04798561151079
+  },
+  "U012": {
+    "average_login_hour": 10.719095477386935,
+    "login_deviation": 3.027001422523,
+    "normal_devices": [
+      "D-1289",
+      "D-3952",
+      "D-9148",
+      "D-9653",
+      "D-9991"
+    ],
+    "normal_ip_prefixes": [
+      "10.184.138"
+    ],
+    "average_data_usage": 45.570452261306535
+  },
+  "U013": {
+    "average_login_hour": 11.392109144542774,
+    "login_deviation": 2.5287803143028684,
+    "normal_devices": [
+      "D-1548",
+      "D-6625",
+      "D-9045",
+      "D-9187",
+      "D-9312",
+      "D-9375",
+      "D-9660",
+      "D-9864",
+      "D-9906",
+      "D-9980",
+      "D-9993"
+    ],
+    "normal_ip_prefixes": [
+      "10.130.106",
+      "10.22.134"
+    ],
+    "average_data_usage": 38.30621681415929
+  },
+  "U014": {
+    "average_login_hour": 10.279793158313446,
+    "login_deviation": 3.026619427625346,
+    "normal_devices": [
+      "D-2970",
+      "D-9020",
+      "D-9179",
+      "D-9430",
+      "D-9875",
+      "D-9925"
+    ],
+    "normal_ip_prefixes": [
+      "10.152.11",
+      "10.56.104"
+    ],
+    "average_data_usage": 40.01737470167064
+  },
+  "U015": {
+    "average_login_hour": 11.408575197889183,
+    "login_deviation": 2.5689849462665024,
+    "normal_devices": [
+      "D-7820",
+      "D-9015",
+      "D-9292",
+      "D-9353",
+      "D-9362",
+      "D-9401",
+      "D-9482",
+      "D-9817"
+    ],
+    "normal_ip_prefixes": [
+      "10.202.145",
+      "10.69.80"
+    ],
+    "average_data_usage": 39.807361477572556
+  },
+  "U016": {
+    "average_login_hour": 11.313838903170524,
+    "login_deviation": 2.5619350035135025,
+    "normal_devices": [
+      "D-7735",
+      "D-9196",
+      "D-9281",
+      "D-9434",
+      "D-9487",
+      "D-9556",
+      "D-9632",
+      "D-9641",
+      "D-9937"
+    ],
+    "normal_ip_prefixes": [
+      "10.241.122"
+    ],
+    "average_data_usage": 34.81372750642674
+  },
+  "U017": {
+    "average_login_hour": 10.91435070306038,
+    "login_deviation": 2.8879756253245406,
+    "normal_devices": [
+      "D-2232",
+      "D-9418",
+      "D-9631",
+      "D-9698",
+      "D-9910",
+      "D-9990"
+    ],
+    "normal_ip_prefixes": [
+      "10.252.101",
+      "10.252.24"
+    ],
+    "average_data_usage": 38.4112158808933
+  },
+  "U018": {
+    "average_login_hour": 10.447777777777778,
+    "login_deviation": 3.1287051851851855,
+    "normal_devices": [
+      "D-3406",
+      "D-5074",
+      "D-9173",
+      "D-9249",
+      "D-9343",
+      "D-9516",
+      "D-9681",
+      "D-9939"
+    ],
+    "normal_ip_prefixes": [
+      "10.83.252"
+    ],
+    "average_data_usage": 33.08384
+  },
+  "U019": {
+    "average_login_hour": 10.632922824302133,
+    "login_deviation": 3.100071990746358,
+    "normal_devices": [
+      "D-3125",
+      "D-3987",
+      "D-9067",
+      "D-9135",
+      "D-9161",
+      "D-9372",
+      "D-9483",
+      "D-9644"
+    ],
+    "normal_ip_prefixes": [
+      "10.209.243",
+      "10.84.172"
+    ],
+    "average_data_usage": 38.85182266009852
+  },
+  "U020": {
+    "average_login_hour": 10.900042735042735,
+    "login_deviation": 2.7072246329169407,
+    "normal_devices": [
+      "D-2908",
+      "D-5967",
+      "D-9138",
+      "D-9340",
+      "D-9792",
+      "D-9810"
+    ],
+    "normal_ip_prefixes": [
+      "10.228.157"
+    ],
+    "average_data_usage": 44.61894871794872
+  },
+  "U021": {
+    "average_login_hour": 11.2875,
+    "login_deviation": 2.3965350877192986,
+    "normal_devices": [
+      "D-5080",
+      "D-7232",
+      "D-9073",
+      "D-9096",
+      "D-9103",
+      "D-9221",
+      "D-9356",
+      "D-9546",
+      "D-9627",
+      "D-9790",
+      "D-9901",
+      "D-9909"
+    ],
+    "normal_ip_prefixes": [
+      "10.111.222",
+      "10.13.241"
+    ],
+    "average_data_usage": 45.71026315789473
+  },
+  "U022": {
+    "average_login_hour": 11.565351993214586,
+    "login_deviation": 2.5838188226102683,
+    "normal_devices": [
+      "D-1903",
+      "D-8895",
+      "D-9029",
+      "D-9133",
+      "D-9447",
+      "D-9508",
+      "D-9814",
+      "D-9993"
+    ],
+    "normal_ip_prefixes": [
+      "10.171.6",
+      "10.239.180"
+    ],
+    "average_data_usage": 42.23552162849873
+  },
+  "U023": {
+    "average_login_hour": 11.243407960199006,
+    "login_deviation": 2.9565938961906886,
+    "normal_devices": [
+      "D-5797",
+      "D-8390",
+      "D-9036",
+      "D-9071",
+      "D-9345",
+      "D-9379",
+      "D-9628",
+      "D-9708",
+      "D-9737",
+      "D-9766",
+      "D-9930"
+    ],
+    "normal_ip_prefixes": [
+      "10.247.254",
+      "10.62.124"
+    ],
+    "average_data_usage": 39.0705472636816
+  },
+  "U024": {
+    "average_login_hour": 11.066905330151155,
+    "login_deviation": 2.689889174323075,
+    "normal_devices": [
+      "D-4713",
+      "D-9042",
+      "D-9062",
+      "D-9309",
+      "D-9406",
+      "D-9503",
+      "D-9519",
+      "D-9523",
+      "D-9575",
+      "D-9792"
+    ],
+    "normal_ip_prefixes": [
+      "10.106.4",
+      "10.155.145"
+    ],
+    "average_data_usage": 38.30470167064439
+  },
+  "U025": {
+    "average_login_hour": 10.657654320987653,
+    "login_deviation": 3.209268099375096,
+    "normal_devices": [
+      "D-1504",
+      "D-3299",
+      "D-9141",
+      "D-9258",
+      "D-9380",
+      "D-9410",
+      "D-9500",
+      "D-9756",
+      "D-9794",
+      "D-9827",
+      "D-9913",
+      "D-9968"
+    ],
+    "normal_ip_prefixes": [
+      "10.239.232"
+    ],
+    "average_data_usage": 48.95570370370372
+  },
+  "U026": {
+    "average_login_hour": 11.333333333333334,
+    "login_deviation": 2.561532385466035,
+    "normal_devices": [
+      "D-2197",
+      "D-9107",
+      "D-9173",
+      "D-9189",
+      "D-9313",
+      "D-9338",
+      "D-9821",
+      "D-9907"
+    ],
+    "normal_ip_prefixes": [
+      "10.26.67"
+    ],
+    "average_data_usage": 41.56049763033175
+  },
+  "U027": {
+    "average_login_hour": 10.958333333333334,
+    "login_deviation": 2.948881172839506,
+    "normal_devices": [
+      "D-2215",
+      "D-7661",
+      "D-9004",
+      "D-9269",
+      "D-9419",
+      "D-9501",
+      "D-9617"
+    ],
+    "normal_ip_prefixes": [
+      "10.59.208",
+      "10.86.128"
+    ],
+    "average_data_usage": 34.81601851851852
+  },
+  "U028": {
+    "average_login_hour": 10.340024937655862,
+    "login_deviation": 3.0929925808919094,
+    "normal_devices": [
+      "D-8217",
+      "D-8268",
+      "D-9078",
+      "D-9090",
+      "D-9216",
+      "D-9755"
+    ],
+    "normal_ip_prefixes": [
+      "10.139.100",
+      "10.98.163"
+    ],
+    "average_data_usage": 38.84785536159601
+  },
+  "U029": {
+    "average_login_hour": 11.06298593879239,
+    "login_deviation": 2.784739967202146,
+    "normal_devices": [
+      "D-9220",
+      "D-9302",
+      "D-9330",
+      "D-9456",
+      "D-9503",
+      "D-9563",
+      "D-9588",
+      "D-9733",
+      "D-9764",
+      "D-9819",
+      "D-9848",
+      "D-9869",
+      "D-9881",
+      "D-9938",
+      "D-9965"
+    ],
+    "normal_ip_prefixes": [
+      "10.227.176",
+      "10.90.185"
+    ],
+    "average_data_usage": 28.305831265508687
+  },
+  "U030": {
+    "average_login_hour": 10.578828828828827,
+    "login_deviation": 3.006704739137172,
+    "normal_devices": [
+      "D-1729",
+      "D-2448",
+      "D-9049",
+      "D-9050",
+      "D-9597",
+      "D-9602",
+      "D-9606",
+      "D-9960"
+    ],
+    "normal_ip_prefixes": [
+      "10.85.190"
+    ],
+    "average_data_usage": 47.475429975429975
+  },
+  "U031": {
+    "average_login_hour": 10.517661097852027,
+    "login_deviation": 3.329940400582514,
+    "normal_devices": [
+      "D-3273",
+      "D-3916",
+      "D-9106",
+      "D-9151",
+      "D-9655",
+      "D-9693",
+      "D-9751",
+      "D-9776",
+      "D-9789",
+      "D-9864",
+      "D-9920"
+    ],
+    "normal_ip_prefixes": [
+      "10.244.17"
+    ],
+    "average_data_usage": 42.98713603818616
+  },
+  "U032": {
+    "average_login_hour": 11.084123222748815,
+    "login_deviation": 2.8679945044660573,
+    "normal_devices": [
+      "D-4575",
+      "D-6297",
+      "D-9057",
+      "D-9124",
+      "D-9244",
+      "D-9996"
+    ],
+    "normal_ip_prefixes": [
+      "10.248.224",
+      "10.252.240"
+    ],
+    "average_data_usage": 41.587464454976306
+  },
+  "U033": {
+    "average_login_hour": 11.080178173719377,
+    "login_deviation": 2.773657207388191,
+    "normal_devices": [
+      "D-6565",
+      "D-9021",
+      "D-9113",
+      "D-9722",
+      "D-9763",
+      "D-9904",
+      "D-9911",
+      "D-9937"
+    ],
+    "normal_ip_prefixes": [
+      "10.185.5"
+    ],
+    "average_data_usage": 46.13291759465479
+  },
+  "U034": {
+    "average_login_hour": 10.899344135802469,
+    "login_deviation": 2.7961398319615913,
+    "normal_devices": [
+      "D-5893",
+      "D-9011",
+      "D-9324",
+      "D-9432",
+      "D-9438",
+      "D-9479",
+      "D-9527",
+      "D-9612",
+      "D-9828",
+      "D-9889",
+      "D-9978"
+    ],
+    "normal_ip_prefixes": [
+      "10.213.14",
+      "10.75.233"
+    ],
+    "average_data_usage": 47.23543981481481
+  },
+  "U035": {
+    "average_login_hour": 10.35357744107744,
+    "login_deviation": 3.0824675628337244,
+    "normal_devices": [
+      "D-3987",
+      "D-6904",
+      "D-9125",
+      "D-9148",
+      "D-9261",
+      "D-9281",
+      "D-9329",
+      "D-9347"
+    ],
+    "normal_ip_prefixes": [
+      "10.59.143"
+    ],
+    "average_data_usage": 34.84717171717172
+  },
+  "U036": {
+    "average_login_hour": 10.562942061700527,
+    "login_deviation": 2.9134979881001515,
+    "normal_devices": [
+      "D-7551",
+      "D-9103",
+      "D-9427",
+      "D-9488",
+      "D-9684",
+      "D-9792",
+      "D-9964"
+    ],
+    "normal_ip_prefixes": [
+      "10.175.86"
+    ],
+    "average_data_usage": 39.844356659142214
+  },
+  "U037": {
+    "average_login_hour": 10.58440285204991,
+    "login_deviation": 2.965798278475221,
+    "normal_devices": [
+      "D-7195",
+      "D-9006",
+      "D-9135",
+      "D-9608",
+      "D-9633",
+      "D-9698",
+      "D-9727"
+    ],
+    "normal_ip_prefixes": [
+      "10.158.240",
+      "10.33.248"
+    ],
+    "average_data_usage": 37.94874331550802
+  },
+  "U038": {
+    "average_login_hour": 11.497133497133499,
+    "login_deviation": 2.586095499117612,
+    "normal_devices": [
+      "D-6958",
+      "D-9004",
+      "D-9184",
+      "D-9289",
+      "D-9772",
+      "D-9893",
+      "D-9923"
+    ],
+    "normal_ip_prefixes": [
+      "10.170.79",
+      "10.220.47"
+    ],
+    "average_data_usage": 45.27255528255528
+  },
+  "U039": {
+    "average_login_hour": 10.722813531353134,
+    "login_deviation": 2.8828450233637226,
+    "normal_devices": [
+      "D-1792",
+      "D-9246",
+      "D-9451",
+      "D-9601",
+      "D-9789",
+      "D-9806",
+      "D-9903",
+      "D-9951"
+    ],
+    "normal_ip_prefixes": [
+      "10.43.174",
+      "10.66.55"
+    ],
+    "average_data_usage": 54.88066831683169
+  },
+  "U040": {
+    "average_login_hour": 11.870000000000001,
+    "login_deviation": 2.7053859649122804,
+    "normal_devices": [
+      "D-2149",
+      "D-9148",
+      "D-9231",
+      "D-9244",
+      "D-9261",
+      "D-9395",
+      "D-9455",
+      "D-9468",
+      "D-9474",
+      "D-9518",
+      "D-9635",
+      "D-9720"
+    ],
+    "normal_ip_prefixes": [
+      "10.174.237",
+      "10.212.23"
+    ],
+    "average_data_usage": 37.23489473684211
+  },
+  "U041": {
+    "average_login_hour": 11.627265170407314,
+    "login_deviation": 2.503604869787294,
+    "normal_devices": [
+      "D-7579",
+      "D-9002",
+      "D-9049",
+      "D-9123",
+      "D-9351",
+      "D-9561",
+      "D-9655"
+    ],
+    "normal_ip_prefixes": [
+      "10.143.108",
+      "10.166.183"
+    ],
+    "average_data_usage": 42.766508728179545
+  },
+  "U042": {
+    "average_login_hour": 10.587373737373737,
+    "login_deviation": 2.9787215590245895,
+    "normal_devices": [
+      "D-7196",
+      "D-8923",
+      "D-9241",
+      "D-9541",
+      "D-9620",
+      "D-9630",
+      "D-9751",
+      "D-9900"
+    ],
+    "normal_ip_prefixes": [
+      "10.196.211"
+    ],
+    "average_data_usage": 35.393055555555556
+  },
+  "U043": {
+    "average_login_hour": 11.639592933947773,
+    "login_deviation": 2.5243567145901027,
+    "normal_devices": [
+      "D-4043",
+      "D-9062",
+      "D-9373",
+      "D-9396",
+      "D-9430",
+      "D-9490",
+      "D-9631"
+    ],
+    "normal_ip_prefixes": [
+      "10.126.54",
+      "10.149.123"
+    ],
+    "average_data_usage": 34.79958525345622
+  },
+  "U044": {
+    "average_login_hour": 10.73656462585034,
+    "login_deviation": 3.096563064001111,
+    "normal_devices": [
+      "D-1182",
+      "D-6351",
+      "D-9130",
+      "D-9374",
+      "D-9523",
+      "D-9683"
+    ],
+    "normal_ip_prefixes": [
+      "10.125.83",
+      "10.33.66"
+    ],
+    "average_data_usage": 43.91058673469388
+  },
+  "U045": {
+    "average_login_hour": 11.009175531914893,
+    "login_deviation": 2.8079832031839445,
+    "normal_devices": [
+      "D-1481",
+      "D-6452",
+      "D-9177",
+      "D-9461",
+      "D-9749",
+      "D-9987"
+    ],
+    "normal_ip_prefixes": [
+      "10.105.146"
+    ],
+    "average_data_usage": 45.31220744680851
+  },
+  "U046": {
+    "average_login_hour": 10.635590669676446,
+    "login_deviation": 3.1841731677613647,
+    "normal_devices": [
+      "D-4486",
+      "D-9088",
+      "D-9438",
+      "D-9508",
+      "D-9607",
+      "D-9656"
+    ],
+    "normal_ip_prefixes": [
+      "10.130.40",
+      "10.165.121"
+    ],
+    "average_data_usage": 46.21327313769753
+  },
+  "U047": {
+    "average_login_hour": 10.331370192307693,
+    "login_deviation": 3.082864313671105,
+    "normal_devices": [
+      "D-2480",
+      "D-3226",
+      "D-9140",
+      "D-9337",
+      "D-9990"
+    ],
+    "normal_ip_prefixes": [
+      "10.250.217",
+      "10.67.250"
+    ],
+    "average_data_usage": 39.852956730769236
+  },
+  "U048": {
+    "average_login_hour": 11.053209876543209,
+    "login_deviation": 2.7498527663465935,
+    "normal_devices": [
+      "D-1966",
+      "D-8084",
+      "D-9029",
+      "D-9256",
+      "D-9584",
+      "D-9909"
+    ],
+    "normal_ip_prefixes": [
+      "10.84.164"
+    ],
+    "average_data_usage": 38.41812345679013
+  },
+  "U049": {
+    "average_login_hour": 11.384879336349925,
+    "login_deviation": 2.633171242740047,
+    "normal_devices": [
+      "D-4983",
+      "D-9047",
+      "D-9049",
+      "D-9495",
+      "D-9607",
+      "D-9725",
+      "D-9810"
+    ],
+    "normal_ip_prefixes": [
+      "10.205.214"
+    ],
+    "average_data_usage": 36.3970814479638
+  },
+  "U050": {
+    "average_login_hour": 10.832692307692307,
+    "login_deviation": 2.8553809171597635,
+    "normal_devices": [
+      "D-1106",
+      "D-9083",
+      "D-9441",
+      "D-9494",
+      "D-9683",
+      "D-9748",
+      "D-9903"
+    ],
+    "normal_ip_prefixes": [
+      "10.106.141"
+    ],
+    "average_data_usage": 39.775168269230775
+  },
+  "U051": {
+    "average_login_hour": 11.543317422434367,
+    "login_deviation": 2.433762813684892,
+    "normal_devices": [
+      "D-4450",
+      "D-9448",
+      "D-9830"
+    ],
+    "normal_ip_prefixes": [
+      "10.226.164"
+    ],
+    "average_data_usage": 42.7599522673031
+  },
+  "U052": {
+    "average_login_hour": 10.956234718826407,
+    "login_deviation": 2.6561681641469543,
+    "normal_devices": [
+      "D-7360",
+      "D-9030",
+      "D-9139",
+      "D-9202",
+      "D-9303",
+      "D-9375",
+      "D-9598",
+      "D-9608",
+      "D-9921",
+      "D-9994"
+    ],
+    "normal_ip_prefixes": [
+      "10.175.218"
+    ],
+    "average_data_usage": 40.62149144254279
+  },
+  "U053": {
+    "average_login_hour": 10.973992248062013,
+    "login_deviation": 2.908525869839553,
+    "normal_devices": [
+      "D-1988",
+      "D-8008",
+      "D-9038",
+      "D-9192",
+      "D-9211",
+      "D-9229",
+      "D-9317",
+      "D-9992"
+    ],
+    "normal_ip_prefixes": [
+      "10.231.169",
+      "10.24.187"
+    ],
+    "average_data_usage": 37.84258139534884
+  },
+  "U054": {
+    "average_login_hour": 11.22849040139616,
+    "login_deviation": 2.6932007985892197,
+    "normal_devices": [
+      "D-3190",
+      "D-3701",
+      "D-9144",
+      "D-9551"
+    ],
+    "normal_ip_prefixes": [
+      "10.222.147",
+      "10.66.122"
+    ],
+    "average_data_usage": 37.04848167539267
+  },
+  "U055": {
+    "average_login_hour": 11.621471471471473,
+    "login_deviation": 2.5150150150150146,
+    "normal_devices": [
+      "D-2772",
+      "D-5576",
+      "D-9345",
+      "D-9560",
+      "D-9583",
+      "D-9598",
+      "D-9734",
+      "D-9825",
+      "D-9919"
+    ],
+    "normal_ip_prefixes": [
+      "10.53.7"
+    ],
+    "average_data_usage": 55.54281531531532
+  },
+  "U056": {
+    "average_login_hour": 11.759822866344605,
+    "login_deviation": 2.5539783114347285,
+    "normal_devices": [
+      "D-4023",
+      "D-7597",
+      "D-9274",
+      "D-9786"
+    ],
+    "normal_ip_prefixes": [
+      "10.115.116"
+    ],
+    "average_data_usage": 41.126376811594206
+  },
+  "U057": {
+    "average_login_hour": 11.455283505154641,
+    "login_deviation": 2.40377276189464,
+    "normal_devices": [
+      "D-2906",
+      "D-9017",
+      "D-9207",
+      "D-9233",
+      "D-9338",
+      "D-9431",
+      "D-9603",
+      "D-9847",
+      "D-9940"
+    ],
+    "normal_ip_prefixes": [
+      "10.122.60",
+      "10.144.98"
+    ],
+    "average_data_usage": 37.3630412371134
+  },
+  "U058": {
+    "average_login_hour": 10.34162520729685,
+    "login_deviation": 3.0396743479946866,
+    "normal_devices": [
+      "D-4093",
+      "D-4848",
+      "D-9072",
+      "D-9154",
+      "D-9358",
+      "D-9494",
+      "D-9847",
+      "D-9978"
+    ],
+    "normal_ip_prefixes": [
+      "10.217.38",
+      "10.50.51"
+    ],
+    "average_data_usage": 43.78925373134328
+  },
+  "U059": {
+    "average_login_hour": 10.770226917057903,
+    "login_deviation": 3.0533482848053373,
+    "normal_devices": [
+      "D-6167",
+      "D-9067",
+      "D-9097",
+      "D-9221",
+      "D-9471",
+      "D-9490",
+      "D-9629",
+      "D-9800",
+      "D-9921",
+      "D-9963"
+    ],
+    "normal_ip_prefixes": [
+      "10.25.115"
+    ],
+    "average_data_usage": 31.907934272300466
+  },
+  "U060": {
+    "average_login_hour": 11.419376026272577,
+    "login_deviation": 2.4421983061952486,
+    "normal_devices": [
+      "D-2774",
+      "D-6448",
+      "D-9043",
+      "D-9131",
+      "D-9164",
+      "D-9328",
+      "D-9846",
+      "D-9946",
+      "D-9962"
+    ],
+    "normal_ip_prefixes": [
+      "10.51.121"
+    ],
+    "average_data_usage": 38.48527093596059
+  },
+  "U061": {
+    "average_login_hour": 11.621319796954312,
+    "login_deviation": 2.449376433301554,
+    "normal_devices": [
+      "D-2752",
+      "D-9002",
+      "D-9006",
+      "D-9020",
+      "D-9268",
+      "D-9458",
+      "D-9779",
+      "D-9789",
+      "D-9907"
+    ],
+    "normal_ip_prefixes": [
+      "10.112.160"
+    ],
+    "average_data_usage": 47.6894923857868
+  },
+  "U062": {
+    "average_login_hour": 11.354029733959313,
+    "login_deviation": 2.440471467301461,
+    "normal_devices": [
+      "D-5174",
+      "D-6124",
+      "D-9029",
+      "D-9135",
+      "D-9236",
+      "D-9542",
+      "D-9591",
+      "D-9748",
+      "D-9773",
+      "D-9855",
+      "D-9885",
+      "D-9985"
+    ],
+    "normal_ip_prefixes": [
+      "10.172.79"
+    ],
+    "average_data_usage": 46.275258215962445
+  },
+  "U063": {
+    "average_login_hour": 11.13660394265233,
+    "login_deviation": 2.65920217173469,
+    "normal_devices": [
+      "D-3691",
+      "D-3772",
+      "D-9265",
+      "D-9449"
+    ],
+    "normal_ip_prefixes": [
+      "10.220.166"
+    ],
+    "average_data_usage": 46.92045698924732
+  },
+  "U064": {
+    "average_login_hour": 11.532941176470588,
+    "login_deviation": 2.4257374855824683,
+    "normal_devices": [
+      "D-7334",
+      "D-9010",
+      "D-9237",
+      "D-9325",
+      "D-9331",
+      "D-9567",
+      "D-9580",
+      "D-9585",
+      "D-9715"
+    ],
+    "normal_ip_prefixes": [
+      "10.148.59",
+      "10.42.56"
+    ],
+    "average_data_usage": 39.24597647058823
+  },
+  "U065": {
+    "average_login_hour": 10.930085470085471,
+    "login_deviation": 2.5821678720140255,
+    "normal_devices": [
+      "D-7885",
+      "D-9056",
+      "D-9070",
+      "D-9107",
+      "D-9409",
+      "D-9656",
+      "D-9979"
+    ],
+    "normal_ip_prefixes": [
+      "10.13.144",
+      "10.15.165"
+    ],
+    "average_data_usage": 42.83358974358974
+  },
+  "U066": {
+    "average_login_hour": 10.385845896147403,
+    "login_deviation": 3.049773995606172,
+    "normal_devices": [
+      "D-7069",
+      "D-9696"
+    ],
+    "normal_ip_prefixes": [
+      "10.66.38"
+    ],
+    "average_data_usage": 44.032713567839195
+  },
+  "U067": {
+    "average_login_hour": 10.672998366013074,
+    "login_deviation": 2.666642236960144,
+    "normal_devices": [
+      "D-5742",
+      "D-6791",
+      "D-9163",
+      "D-9362",
+      "D-9768",
+      "D-9819",
+      "D-9965"
+    ],
+    "normal_ip_prefixes": [
+      "10.226.124",
+      "10.254.165"
+    ],
+    "average_data_usage": 48.846568627450985
+  },
+  "U068": {
+    "average_login_hour": 10.363386123680241,
+    "login_deviation": 2.9720130969199374,
+    "normal_devices": [
+      "D-1933",
+      "D-8799",
+      "D-9101",
+      "D-9228",
+      "D-9243",
+      "D-9294",
+      "D-9350",
+      "D-9664"
+    ],
+    "normal_ip_prefixes": [
+      "10.112.142",
+      "10.127.19"
+    ],
+    "average_data_usage": 36.90712669683258
+  },
+  "U069": {
+    "average_login_hour": 10.358076923076924,
+    "login_deviation": 3.190130834976989,
+    "normal_devices": [
+      "D-5278",
+      "D-8943",
+      "D-9076",
+      "D-9332",
+      "D-9338",
+      "D-9714"
+    ],
+    "normal_ip_prefixes": [
+      "10.139.81",
+      "10.168.83"
+    ],
+    "average_data_usage": 48.82192307692308
+  },
+  "U070": {
+    "average_login_hour": 10.671301020408162,
+    "login_deviation": 3.119845897542691,
+    "normal_devices": [
+      "D-7915",
+      "D-9012",
+      "D-9482",
+      "D-9561",
+      "D-9772",
+      "D-9945"
+    ],
+    "normal_ip_prefixes": [
+      "10.11.15",
+      "10.13.27"
+    ],
+    "average_data_usage": 49.58107142857143
+  },
+  "U071": {
+    "average_login_hour": 10.78868613138686,
+    "login_deviation": 2.641621823219138,
+    "normal_devices": [
+      "D-4095",
+      "D-9230",
+      "D-9516",
+      "D-9625",
+      "D-9760",
+      "D-9789",
+      "D-9874",
+      "D-9902"
+    ],
+    "normal_ip_prefixes": [
+      "10.163.117",
+      "10.222.253"
+    ],
+    "average_data_usage": 32.89839416058395
+  },
+  "U072": {
+    "average_login_hour": 11.56570512820513,
+    "login_deviation": 2.4712478427021694,
+    "normal_devices": [
+      "D-3113",
+      "D-4197",
+      "D-9058",
+      "D-9275"
+    ],
+    "normal_ip_prefixes": [
+      "10.107.197"
+    ],
+    "average_data_usage": 45.705889423076925
+  },
+  "U073": {
+    "average_login_hour": 10.877872860635694,
+    "login_deviation": 2.7053375258796075,
+    "normal_devices": [
+      "D-2087",
+      "D-7494",
+      "D-9051",
+      "D-9180",
+      "D-9224",
+      "D-9237",
+      "D-9535",
+      "D-9571",
+      "D-9657",
+      "D-9891",
+      "D-9990"
+    ],
+    "normal_ip_prefixes": [
+      "10.186.34"
+    ],
+    "average_data_usage": 32.418997555012226
+  },
+  "U074": {
+    "average_login_hour": 10.708549222797927,
+    "login_deviation": 3.123780951613914,
+    "normal_devices": [
+      "D-2476",
+      "D-9317",
+      "D-9787",
+      "D-9851"
+    ],
+    "normal_ip_prefixes": [
+      "10.203.158",
+      "10.48.74"
+    ],
+    "average_data_usage": 35.71715025906736
+  },
+  "U075": {
+    "average_login_hour": 10.88011617515639,
+    "login_deviation": 2.6940587512308722,
+    "normal_devices": [
+      "D-9146",
+      "D-9159",
+      "D-9180",
+      "D-9334"
+    ],
+    "normal_ip_prefixes": [
+      "10.150.205",
+      "10.24.97"
+    ],
+    "average_data_usage": 46.42075067024128
+  },
+  "U076": {
+    "average_login_hour": 10.669585448392555,
+    "login_deviation": 3.0257423106324137,
+    "normal_devices": [
+      "D-1955",
+      "D-6526",
+      "D-9075",
+      "D-9424",
+      "D-9469",
+      "D-9585",
+      "D-9726",
+      "D-9760",
+      "D-9862"
+    ],
+    "normal_ip_prefixes": [
+      "10.31.225"
+    ],
+    "average_data_usage": 44.831573604060914
+  },
+  "U077": {
+    "average_login_hour": 10.60133495145631,
+    "login_deviation": 2.9884029283312907,
+    "normal_devices": [
+      "D-9157",
+      "D-9243",
+      "D-9379",
+      "D-9730",
+      "D-9743",
+      "D-9989"
+    ],
+    "normal_ip_prefixes": [
+      "10.189.95",
+      "10.61.31"
+    ],
+    "average_data_usage": 37.662936893203884
+  },
+  "U078": {
+    "average_login_hour": 11.029805352798054,
+    "login_deviation": 2.409380716429574,
+    "normal_devices": [
+      "D-8590",
+      "D-9010",
+      "D-9089",
+      "D-9153",
+      "D-9386",
+      "D-9454",
+      "D-9954",
+      "D-9983"
+    ],
+    "normal_ip_prefixes": [
+      "10.101.201"
+    ],
+    "average_data_usage": 39.32581508515815
+  },
+  "U079": {
+    "average_login_hour": 11.615948963317386,
+    "login_deviation": 2.5487584228077806,
+    "normal_devices": [
+      "D-3152",
+      "D-7261",
+      "D-9014",
+      "D-9031",
+      "D-9342",
+      "D-9599",
+      "D-9621",
+      "D-9680"
+    ],
+    "normal_ip_prefixes": [
+      "10.215.83",
+      "10.98.31"
+    ],
+    "average_data_usage": 45.35011961722488
+  },
+  "U080": {
+    "average_login_hour": 10.633999999999999,
+    "login_deviation": 3.1373233333333332,
+    "normal_devices": [
+      "D-2261",
+      "D-3649",
+      "D-9034",
+      "D-9118",
+      "D-9400",
+      "D-9451",
+      "D-9769"
+    ],
+    "normal_ip_prefixes": [
+      "10.89.78"
+    ],
+    "average_data_usage": 39.7079
+  },
+  "U081": {
+    "average_login_hour": 10.429893529893532,
+    "login_deviation": 2.9755541335393914,
+    "normal_devices": [
+      "D-1453",
+      "D-5586",
+      "D-9635"
+    ],
+    "normal_ip_prefixes": [
+      "10.90.73"
+    ],
+    "average_data_usage": 46.161990171990176
+  },
+  "U082": {
+    "average_login_hour": 10.74184914841849,
+    "login_deviation": 3.2278769365561413,
+    "normal_devices": [
+      "D-3044",
+      "D-3304",
+      "D-9004",
+      "D-9070",
+      "D-9106",
+      "D-9260",
+      "D-9294",
+      "D-9470"
+    ],
+    "normal_ip_prefixes": [
+      "10.114.113",
+      "10.70.227"
+    ],
+    "average_data_usage": 34.77992700729927
+  },
+  "U083": {
+    "average_login_hour": 11.041268033409263,
+    "login_deviation": 2.596697125205176,
+    "normal_devices": [
+      "D-4158",
+      "D-9039",
+      "D-9064",
+      "D-9130",
+      "D-9203",
+      "D-9374",
+      "D-9665",
+      "D-9715",
+      "D-9908",
+      "D-9956",
+      "D-9964"
+    ],
+    "normal_ip_prefixes": [
+      "10.123.10"
+    ],
+    "average_data_usage": 35.613211845102505
+  },
+  "U084": {
+    "average_login_hour": 10.861736474694588,
+    "login_deviation": 2.6857846093400215,
+    "normal_devices": [
+      "D-4423",
+      "D-4829",
+      "D-9005",
+      "D-9079",
+      "D-9398",
+      "D-9476",
+      "D-9520",
+      "D-9599",
+      "D-9726",
+      "D-9889"
+    ],
+    "normal_ip_prefixes": [
+      "10.110.101",
+      "10.184.231"
+    ],
+    "average_data_usage": 42.52083769633508
+  },
+  "U085": {
+    "average_login_hour": 10.98559523809524,
+    "login_deviation": 2.6872981859410436,
+    "normal_devices": [
+      "D-9192",
+      "D-9520",
+      "D-9597",
+      "D-9750",
+      "D-9849"
+    ],
+    "normal_ip_prefixes": [
+      "10.172.237",
+      "10.63.249"
+    ],
+    "average_data_usage": 36.39242857142857
+  },
+  "U086": {
+    "average_login_hour": 10.432947729220224,
+    "login_deviation": 3.0510471117690208,
+    "normal_devices": [
+      "D-2673",
+      "D-5642",
+      "D-9429",
+      "D-9468",
+      "D-9839",
+      "D-9909"
+    ],
+    "normal_ip_prefixes": [
+      "10.236.59"
+    ],
+    "average_data_usage": 43.45858611825193
+  },
+  "U087": {
+    "average_login_hour": 10.746102819237148,
+    "login_deviation": 2.757808387581165,
+    "normal_devices": [
+      "D-3917",
+      "D-6431",
+      "D-9041",
+      "D-9409"
+    ],
+    "normal_ip_prefixes": [
+      "10.29.89",
+      "10.77.164"
+    ],
+    "average_data_usage": 44.039029850746275
+  },
+  "U088": {
+    "average_login_hour": 11.470055821371611,
+    "login_deviation": 2.5956687881077207,
+    "normal_devices": [
+      "D-8402",
+      "D-9005",
+      "D-9265",
+      "D-9445",
+      "D-9626",
+      "D-9689",
+      "D-9717",
+      "D-9790"
+    ],
+    "normal_ip_prefixes": [
+      "10.33.49",
+      "10.83.224"
+    ],
+    "average_data_usage": 37.6644019138756
+  },
+  "U089": {
+    "average_login_hour": 11.219285120532001,
+    "login_deviation": 2.561319892289227,
+    "normal_devices": [
+      "D-8629",
+      "D-9082",
+      "D-9116",
+      "D-9164",
+      "D-9365",
+      "D-9446",
+      "D-9932",
+      "D-9957"
+    ],
+    "normal_ip_prefixes": [
+      "10.146.169",
+      "10.85.97"
+    ],
+    "average_data_usage": 46.654788029925186
+  },
+  "U090": {
+    "average_login_hour": 10.587682926829268,
+    "login_deviation": 2.9957810826888758,
+    "normal_devices": [
+      "D-2583",
+      "D-8629",
+      "D-9338",
+      "D-9369",
+      "D-9667",
+      "D-9682",
+      "D-9827",
+      "D-9936"
+    ],
+    "normal_ip_prefixes": [
+      "10.215.178",
+      "10.46.145"
+    ],
+    "average_data_usage": 44.36678048780488
+  },
+  "U091": {
+    "average_login_hour": 10.721434200157603,
+    "login_deviation": 2.9297250119693663,
+    "normal_devices": [
+      "D-7541",
+      "D-7552",
+      "D-9138",
+      "D-9459",
+      "D-9503",
+      "D-9539",
+      "D-9579",
+      "D-9580",
+      "D-9587",
+      "D-9607",
+      "D-9645",
+      "D-9898"
+    ],
+    "normal_ip_prefixes": [
+      "10.156.68",
+      "10.209.42"
+    ],
+    "average_data_usage": 39.871536643026005
+  },
+  "U092": {
+    "average_login_hour": 11.587342342342343,
+    "login_deviation": 2.4445062089116143,
+    "normal_devices": [
+      "D-2167",
+      "D-2582",
+      "D-9275",
+      "D-9441"
+    ],
+    "normal_ip_prefixes": [
+      "10.214.5"
+    ],
+    "average_data_usage": 39.77391891891892
+  },
+  "U093": {
+    "average_login_hour": 10.633047385620914,
+    "login_deviation": 3.2466206907599644,
+    "normal_devices": [
+      "D-2817",
+      "D-9047",
+      "D-9326",
+      "D-9335",
+      "D-9381",
+      "D-9401",
+      "D-9413"
+    ],
+    "normal_ip_prefixes": [
+      "10.224.52",
+      "10.59.27"
+    ],
+    "average_data_usage": 42.51593137254902
+  },
+  "U094": {
+    "average_login_hour": 11.443411764705882,
+    "login_deviation": 2.242071141868512,
+    "normal_devices": [
+      "D-4726",
+      "D-8145",
+      "D-9041",
+      "D-9111",
+      "D-9765",
+      "D-9873",
+      "D-9888"
+    ],
+    "normal_ip_prefixes": [
+      "10.58.72"
+    ],
+    "average_data_usage": 49.86051764705883
+  },
+  "U095": {
+    "average_login_hour": 11.397148594377507,
+    "login_deviation": 2.4513744617022306,
+    "normal_devices": [
+      "D-8191",
+      "D-9026",
+      "D-9183",
+      "D-9250"
+    ],
+    "normal_ip_prefixes": [
+      "10.107.120",
+      "10.79.181"
+    ],
+    "average_data_usage": 33.768819277108435
+  },
+  "U096": {
+    "average_login_hour": 10.506920556920559,
+    "login_deviation": 2.716603179011042,
+    "normal_devices": [
+      "D-3861",
+      "D-9046",
+      "D-9142",
+      "D-9248",
+      "D-9511",
+      "D-9643",
+      "D-9960",
+      "D-9961",
+      "D-9985"
+    ],
+    "normal_ip_prefixes": [
+      "10.96.177"
+    ],
+    "average_data_usage": 38.18117936117936
+  },
+  "U097": {
+    "average_login_hour": 10.372833723653397,
+    "login_deviation": 3.050021481314912,
+    "normal_devices": [
+      "D-9006",
+      "D-9011",
+      "D-9014",
+      "D-9328",
+      "D-9374",
+      "D-9489",
+      "D-9763",
+      "D-9891"
+    ],
+    "normal_ip_prefixes": [
+      "10.204.131",
+      "10.229.249"
+    ],
+    "average_data_usage": 40.27152224824356
+  },
+  "U098": {
+    "average_login_hour": 10.91369680851064,
+    "login_deviation": 2.6723496208691717,
+    "normal_devices": [
+      "D-4078",
+      "D-9074",
+      "D-9084",
+      "D-9219",
+      "D-9476",
+      "D-9719"
+    ],
+    "normal_ip_prefixes": [
+      "10.183.120"
+    ],
+    "average_data_usage": 44.040372340425535
+  },
+  "U099": {
+    "average_login_hour": 11.04653846153846,
+    "login_deviation": 2.8115489809335963,
+    "normal_devices": [
+      "D-4244",
+      "D-9182",
+      "D-9258",
+      "D-9635",
+      "D-9722"
+    ],
+    "normal_ip_prefixes": [
+      "10.221.85",
+      "10.48.204"
+    ],
+    "average_data_usage": 46.052615384615386
+  },
+  "U100": {
+    "average_login_hour": 11.235983935742972,
+    "login_deviation": 2.764414961049015,
+    "normal_devices": [
+      "D-5808",
+      "D-8902",
+      "D-9056",
+      "D-9244",
+      "D-9426",
+      "D-9868"
+    ],
+    "normal_ip_prefixes": [
+      "10.182.8"
+    ],
+    "average_data_usage": 41.02113253012048
+  },
+  "U101": {
+    "average_login_hour": 11.460426731078902,
+    "login_deviation": 2.765660614405626,
+    "normal_devices": [
+      "D-8173",
+      "D-9351",
+      "D-9374",
+      "D-9430"
+    ],
+    "normal_ip_prefixes": [
+      "10.203.193"
+    ],
+    "average_data_usage": 42.05753623188406
+  },
+  "U102": {
+    "average_login_hour": 11.532252252252253,
+    "login_deviation": 2.4786228390552716,
+    "normal_devices": [
+      "D-8635",
+      "D-8924",
+      "D-9595",
+      "D-9789"
+    ],
+    "normal_ip_prefixes": [
+      "10.142.129"
+    ],
+    "average_data_usage": 43.51632432432433
+  },
+  "U103": {
+    "average_login_hour": 11.503911564625849,
+    "login_deviation": 2.5416770789948626,
+    "normal_devices": [
+      "D-5595",
+      "D-9154",
+      "D-9583",
+      "D-9620",
+      "D-9687",
+      "D-9953"
+    ],
+    "normal_ip_prefixes": [
+      "10.101.213",
+      "10.199.240"
+    ],
+    "average_data_usage": 41.85647959183674
+  },
+  "U104": {
+    "average_login_hour": 10.572069825436408,
+    "login_deviation": 2.8952191425011864,
+    "normal_devices": [
+      "D-5203",
+      "D-9023",
+      "D-9185",
+      "D-9202",
+      "D-9408",
+      "D-9601"
+    ],
+    "normal_ip_prefixes": [
+      "10.114.183",
+      "10.142.153"
+    ],
+    "average_data_usage": 44.75394014962594
+  },
+  "U105": {
+    "average_login_hour": 11.303301127214171,
+    "login_deviation": 2.499870864353116,
+    "normal_devices": [
+      "D-3054",
+      "D-9038",
+      "D-9099",
+      "D-9286",
+      "D-9383",
+      "D-9400",
+      "D-9919",
+      "D-9936"
+    ],
+    "normal_ip_prefixes": [
+      "10.17.206"
+    ],
+    "average_data_usage": 50.05584541062802
+  },
+  "U106": {
+    "average_login_hour": 11.092690058479533,
+    "login_deviation": 2.8273886470562375,
+    "normal_devices": [
+      "D-7713",
+      "D-9040",
+      "D-9222",
+      "D-9409",
+      "D-9499",
+      "D-9609",
+      "D-9809",
+      "D-9856"
+    ],
+    "normal_ip_prefixes": [
+      "10.240.32"
+    ],
+    "average_data_usage": 43.65889724310777
+  },
+  "U107": {
+    "average_login_hour": 10.798286203941732,
+    "login_deviation": 2.7456770705982647,
+    "normal_devices": [
+      "D-5574",
+      "D-7386",
+      "D-9660",
+      "D-9780",
+      "D-9919",
+      "D-9937",
+      "D-9952"
+    ],
+    "normal_ip_prefixes": [
+      "10.185.199"
+    ],
+    "average_data_usage": 40.36195372750643
+  },
+  "U108": {
+    "average_login_hour": 11.362156357388315,
+    "login_deviation": 2.3267682537995533,
+    "normal_devices": [
+      "D-5902",
+      "D-9527",
+      "D-9618",
+      "D-9692",
+      "D-9698",
+      "D-9706",
+      "D-9710"
+    ],
+    "normal_ip_prefixes": [
+      "10.228.105"
+    ],
+    "average_data_usage": 42.45128865979381
+  },
+  "U109": {
+    "average_login_hour": 11.020695102685625,
+    "login_deviation": 2.7409353638357925,
+    "normal_devices": [
+      "D-9065",
+      "D-9114",
+      "D-9218",
+      "D-9342",
+      "D-9434",
+      "D-9504",
+      "D-9711",
+      "D-9716",
+      "D-9722",
+      "D-9800",
+      "D-9866",
+      "D-9931"
+    ],
+    "normal_ip_prefixes": [
+      "10.60.162"
+    ],
+    "average_data_usage": 42.93661137440758
+  },
+  "U110": {
+    "average_login_hour": 10.561097256857856,
+    "login_deviation": 3.115392731803078,
+    "normal_devices": [
+      "D-8155",
+      "D-9206",
+      "D-9230",
+      "D-9241",
+      "D-9595",
+      "D-9927",
+      "D-9930",
+      "D-9942"
+    ],
+    "normal_ip_prefixes": [
+      "10.118.102"
+    ],
+    "average_data_usage": 42.96274314214463
+  },
+  "U111": {
+    "average_login_hour": 11.625555555555556,
+    "login_deviation": 2.6323756613756615,
+    "normal_devices": [
+      "D-8251",
+      "D-9072",
+      "D-9126",
+      "D-9180",
+      "D-9608",
+      "D-9685",
+      "D-9929",
+      "D-9969"
+    ],
+    "normal_ip_prefixes": [
+      "10.231.177"
+    ],
+    "average_data_usage": 46.84245238095239
+  },
+  "U112": {
+    "average_login_hour": 11.517369727047146,
+    "login_deviation": 2.4844068575838367,
+    "normal_devices": [
+      "D-1542",
+      "D-8283",
+      "D-9021",
+      "D-9052",
+      "D-9455",
+      "D-9509",
+      "D-9533",
+      "D-9716",
+      "D-9928"
+    ],
+    "normal_ip_prefixes": [
+      "10.26.104"
+    ],
+    "average_data_usage": 38.302779156327546
+  },
+  "U113": {
+    "average_login_hour": 10.6542654028436,
+    "login_deviation": 2.9567544903903027,
+    "normal_devices": [
+      "D-3048",
+      "D-9054",
+      "D-9180",
+      "D-9224",
+      "D-9239",
+      "D-9371",
+      "D-9428",
+      "D-9495",
+      "D-9618",
+      "D-9760",
+      "D-9798",
+      "D-9832"
+    ],
+    "normal_ip_prefixes": [
+      "10.222.214"
+    ],
+    "average_data_usage": 38.00272511848342
+  },
+  "U114": {
+    "average_login_hour": 10.89610829103215,
+    "login_deviation": 2.6590073608355453,
+    "normal_devices": [
+      "D-3600",
+      "D-9205",
+      "D-9290",
+      "D-9322",
+      "D-9450",
+      "D-9873",
+      "D-9945",
+      "D-9957"
+    ],
+    "normal_ip_prefixes": [
+      "10.101.14",
+      "10.205.146"
+    ],
+    "average_data_usage": 45.52713197969544
+  },
+  "U115": {
+    "average_login_hour": 11.262156862745096,
+    "login_deviation": 2.4867653979238757,
+    "normal_devices": [
+      "D-7524",
+      "D-7918",
+      "D-9244",
+      "D-9296",
+      "D-9684",
+      "D-9718",
+      "D-9836",
+      "D-9904",
+      "D-9984"
+    ],
+    "normal_ip_prefixes": [
+      "10.127.93"
+    ],
+    "average_data_usage": 46.76992941176471
+  },
+  "U116": {
+    "average_login_hour": 11.449798711755234,
+    "login_deviation": 2.5369240433460134,
+    "normal_devices": [
+      "D-4173",
+      "D-9012",
+      "D-9055",
+      "D-9203",
+      "D-9384",
+      "D-9711",
+      "D-9873"
+    ],
+    "normal_ip_prefixes": [
+      "10.22.19"
+    ],
+    "average_data_usage": 48.24589371980676
+  },
+  "U117": {
+    "average_login_hour": 10.681834403997145,
+    "login_deviation": 2.975733301542031,
+    "normal_devices": [
+      "D-5777",
+      "D-8901",
+      "D-9058",
+      "D-9229",
+      "D-9304",
+      "D-9317",
+      "D-9406",
+      "D-9518",
+      "D-9573",
+      "D-9643",
+      "D-9741",
+      "D-9905",
+      "D-9932"
+    ],
+    "normal_ip_prefixes": [
+      "10.150.67",
+      "10.159.159"
+    ],
+    "average_data_usage": 44.12839400428266
+  },
+  "U118": {
+    "average_login_hour": 10.318239795918368,
+    "login_deviation": 3.0132067367763433,
+    "normal_devices": [
+      "D-8730",
+      "D-9230",
+      "D-9284",
+      "D-9292",
+      "D-9325",
+      "D-9512",
+      "D-9766",
+      "D-9956"
+    ],
+    "normal_ip_prefixes": [
+      "10.47.158"
+    ],
+    "average_data_usage": 36.63390306122449
+  },
+  "U119": {
+    "average_login_hour": 11.14067315490673,
+    "login_deviation": 2.742828699017095,
+    "normal_devices": [
+      "D-3434",
+      "D-9527",
+      "D-9632",
+      "D-9685"
+    ],
+    "normal_ip_prefixes": [
+      "10.163.174"
+    ],
+    "average_data_usage": 41.85829683698297
+  },
+  "U120": {
+    "average_login_hour": 10.449447278911565,
+    "login_deviation": 3.050133191031515,
+    "normal_devices": [
+      "D-6180",
+      "D-6977",
+      "D-9013",
+      "D-9076",
+      "D-9244",
+      "D-9286",
+      "D-9326",
+      "D-9365",
+      "D-9410",
+      "D-9488",
+      "D-9545",
+      "D-9667",
+      "D-9964"
+    ],
+    "normal_ip_prefixes": [
+      "10.114.249",
+      "10.24.19"
+    ],
+    "average_data_usage": 40.428239795918365
+  },
+  "U121": {
+    "average_login_hour": 10.314395886889459,
+    "login_deviation": 2.9689005491636986,
+    "normal_devices": [
+      "D-2867",
+      "D-6870",
+      "D-9089",
+      "D-9355",
+      "D-9537",
+      "D-9541",
+      "D-9605",
+      "D-9639",
+      "D-9783",
+      "D-9810",
+      "D-9842",
+      "D-9864",
+      "D-9911"
+    ],
+    "normal_ip_prefixes": [
+      "10.249.32",
+      "10.39.93"
+    ],
+    "average_data_usage": 40.72074550128534
+  },
+  "U122": {
+    "average_login_hour": 10.918984812150281,
+    "login_deviation": 2.8314649000224277,
+    "normal_devices": [
+      "D-3402",
+      "D-9211",
+      "D-9527",
+      "D-9529",
+      "D-9581",
+      "D-9855"
+    ],
+    "normal_ip_prefixes": [
+      "10.175.236",
+      "10.42.51"
+    ],
+    "average_data_usage": 37.92652278177458
+  },
+  "U123": {
+    "average_login_hour": 11.348598130841122,
+    "login_deviation": 2.5680226802923114,
+    "normal_devices": [
+      "D-1704",
+      "D-9122",
+      "D-9335",
+      "D-9512",
+      "D-9553",
+      "D-9714"
+    ],
+    "normal_ip_prefixes": [
+      "10.194.87"
+    ],
+    "average_data_usage": 38.6186214953271
+  },
+  "U124": {
+    "average_login_hour": 10.934701492537313,
+    "login_deviation": 2.64215056558006,
+    "normal_devices": [
+      "D-2599",
+      "D-9058",
+      "D-9116",
+      "D-9406",
+      "D-9444",
+      "D-9982"
+    ],
+    "normal_ip_prefixes": [
+      "10.198.106",
+      "10.248.155"
+    ],
+    "average_data_usage": 40.34452736318408
+  },
+  "U125": {
+    "average_login_hour": 10.678268398268399,
+    "login_deviation": 2.992697138359476,
+    "normal_devices": [
+      "D-8464",
+      "D-9549",
+      "D-9784",
+      "D-9804"
+    ],
+    "normal_ip_prefixes": [
+      "10.132.70"
+    ],
+    "average_data_usage": 43.95748051948051
+  },
+  "U126": {
+    "average_login_hour": 11.669580119965726,
+    "login_deviation": 2.3189557298722585,
+    "normal_devices": [
+      "D-6560",
+      "D-9545",
+      "D-9677",
+      "D-9805",
+      "D-9837",
+      "D-9881",
+      "D-9959"
+    ],
+    "normal_ip_prefixes": [
+      "10.108.109",
+      "10.147.183"
+    ],
+    "average_data_usage": 51.99439588688946
+  },
+  "U127": {
+    "average_login_hour": 10.36288888888889,
+    "login_deviation": 3.1650405925925926,
+    "normal_devices": [
+      "D-2004",
+      "D-7831",
+      "D-9210",
+      "D-9378",
+      "D-9502",
+      "D-9847",
+      "D-9911"
+    ],
+    "normal_ip_prefixes": [
+      "10.173.145",
+      "10.239.104"
+    ],
+    "average_data_usage": 46.21682666666666
+  },
+  "U128": {
+    "average_login_hour": 11.599958745874588,
+    "login_deviation": 2.641544129660491,
+    "normal_devices": [
+      "D-4428",
+      "D-8726",
+      "D-9118",
+      "D-9129",
+      "D-9508",
+      "D-9539",
+      "D-9792",
+      "D-9885"
+    ],
+    "normal_ip_prefixes": [
+      "10.104.13"
+    ],
+    "average_data_usage": 45.71705445544554
+  },
+  "U129": {
+    "average_login_hour": 11.598717948717947,
+    "login_deviation": 2.4510402748616147,
+    "normal_devices": [
+      "D-1355",
+      "D-2197",
+      "D-9203",
+      "D-9440",
+      "D-9475",
+      "D-9763",
+      "D-9828",
+      "D-9829",
+      "D-9858",
+      "D-9875"
+    ],
+    "normal_ip_prefixes": [
+      "10.184.152"
+    ],
+    "average_data_usage": 50.91655086848634
+  },
+  "U130": {
+    "average_login_hour": 11.517626527050611,
+    "login_deviation": 2.2742381879151705,
+    "normal_devices": [
+      "D-7048",
+      "D-9036",
+      "D-9075",
+      "D-9101",
+      "D-9291",
+      "D-9637"
+    ],
+    "normal_ip_prefixes": [
+      "10.166.107",
+      "10.24.46"
+    ],
+    "average_data_usage": 41.14434554973822
+  },
+  "U131": {
+    "average_login_hour": 11.24561191626409,
+    "login_deviation": 2.626029778991342,
+    "normal_devices": [
+      "D-2544",
+      "D-9035",
+      "D-9501",
+      "D-9590",
+      "D-9635",
+      "D-9731",
+      "D-9888"
+    ],
+    "normal_ip_prefixes": [
+      "10.190.155",
+      "10.44.75"
+    ],
+    "average_data_usage": 41.0530193236715
+  },
+  "U132": {
+    "average_login_hour": 11.520697674418603,
+    "login_deviation": 2.603122047953849,
+    "normal_devices": [
+      "D-7904",
+      "D-8688",
+      "D-9206",
+      "D-9542",
+      "D-9556",
+      "D-9600",
+      "D-9776",
+      "D-9988"
+    ],
+    "normal_ip_prefixes": [
+      "10.120.10",
+      "10.160.44"
+    ],
+    "average_data_usage": 38.536906976744184
+  },
+  "U133": {
+    "average_login_hour": 11.380697278911565,
+    "login_deviation": 2.5103207864778563,
+    "normal_devices": [
+      "D-1918",
+      "D-9030",
+      "D-9149",
+      "D-9219",
+      "D-9246",
+      "D-9359",
+      "D-9940",
+      "D-9953"
+    ],
+    "normal_ip_prefixes": [
+      "10.192.119"
+    ],
+    "average_data_usage": 43.41244897959184
+  },
+  "U134": {
+    "average_login_hour": 10.187987271280827,
+    "login_deviation": 3.114243102587325,
+    "normal_devices": [
+      "D-3127",
+      "D-9301",
+      "D-9352"
+    ],
+    "normal_ip_prefixes": [
+      "10.137.72",
+      "10.80.197"
+    ],
+    "average_data_usage": 45.58789976133651
+  },
+  "U135": {
+    "average_login_hour": 10.827498093058734,
+    "login_deviation": 2.8457227787407033,
+    "normal_devices": [
+      "D-7037",
+      "D-9177",
+      "D-9231",
+      "D-9339",
+      "D-9503",
+      "D-9878"
+    ],
+    "normal_ip_prefixes": [
+      "10.224.30",
+      "10.27.133"
+    ],
+    "average_data_usage": 37.172151029748285
+  },
+  "U136": {
+    "average_login_hour": 11.007946735395185,
+    "login_deviation": 2.773357733730116,
+    "normal_devices": [
+      "D-3201",
+      "D-9053",
+      "D-9270",
+      "D-9321",
+      "D-9776",
+      "D-9830"
+    ],
+    "normal_ip_prefixes": [
+      "10.146.205"
+    ],
+    "average_data_usage": 50.67610824742268
+  },
+  "U137": {
+    "average_login_hour": 11.63382800608828,
+    "login_deviation": 2.5646454063370934,
+    "normal_devices": [
+      "D-7572",
+      "D-9022",
+      "D-9162",
+      "D-9288",
+      "D-9663",
+      "D-9676",
+      "D-9785",
+      "D-9834",
+      "D-9968"
+    ],
+    "normal_ip_prefixes": [
+      "10.43.178"
+    ],
+    "average_data_usage": 50.3096803652968
+  },
+  "U138": {
+    "average_login_hour": 10.461934673366835,
+    "login_deviation": 2.9676422312567863,
+    "normal_devices": [
+      "D-2126",
+      "D-7283",
+      "D-9059",
+      "D-9146",
+      "D-9594"
+    ],
+    "normal_ip_prefixes": [
+      "10.114.58",
+      "10.93.103"
+    ],
+    "average_data_usage": 39.67042713567839
+  },
+  "U139": {
+    "average_login_hour": 11.45216049382716,
+    "login_deviation": 2.4845270755764584,
+    "normal_devices": [
+      "D-6069",
+      "D-8636",
+      "D-9206",
+      "D-9220",
+      "D-9972"
+    ],
+    "normal_ip_prefixes": [
+      "10.217.46"
+    ],
+    "average_data_usage": 41.864973544973545
+  },
+  "U140": {
+    "average_login_hour": 10.424353120243529,
+    "login_deviation": 3.0543378995433788,
+    "normal_devices": [
+      "D-1689",
+      "D-2196",
+      "D-9000",
+      "D-9113",
+      "D-9235",
+      "D-9317",
+      "D-9640"
+    ],
+    "normal_ip_prefixes": [
+      "10.114.155"
+    ],
+    "average_data_usage": 46.65009132420091
+  },
+  "U141": {
+    "average_login_hour": 11.40412067696836,
+    "login_deviation": 2.6202833858813857,
+    "normal_devices": [
+      "D-4238",
+      "D-4573",
+      "D-9057",
+      "D-9126",
+      "D-9205",
+      "D-9324",
+      "D-9589",
+      "D-9664",
+      "D-9827"
+    ],
+    "normal_ip_prefixes": [
+      "10.96.108"
+    ],
+    "average_data_usage": 37.694591611479034
+  },
+  "U142": {
+    "average_login_hour": 10.499002493765587,
+    "login_deviation": 3.015713210738739,
+    "normal_devices": [
+      "D-5425",
+      "D-9147",
+      "D-9195",
+      "D-9201",
+      "D-9544",
+      "D-9628",
+      "D-9681",
+      "D-9799",
+      "D-9939"
+    ],
+    "normal_ip_prefixes": [
+      "10.61.151",
+      "10.78.187"
+    ],
+    "average_data_usage": 35.382344139650876
+  },
+  "U143": {
+    "average_login_hour": 11.521204819277111,
+    "login_deviation": 2.716290704988629,
+    "normal_devices": [
+      "D-8056",
+      "D-9227",
+      "D-9371",
+      "D-9471",
+      "D-9473",
+      "D-9605",
+      "D-9621",
+      "D-9663",
+      "D-9805",
+      "D-9823",
+      "D-9981"
+    ],
+    "normal_ip_prefixes": [
+      "10.16.132",
+      "10.248.109"
+    ],
+    "average_data_usage": 36.65990361445784
+  },
+  "U144": {
+    "average_login_hour": 10.967842660178425,
+    "login_deviation": 2.837542598808516,
+    "normal_devices": [
+      "D-3571",
+      "D-9016",
+      "D-9162",
+      "D-9480",
+      "D-9681",
+      "D-9709",
+      "D-9779",
+      "D-9994"
+    ],
+    "normal_ip_prefixes": [
+      "10.130.159"
+    ],
+    "average_data_usage": 35.53289537712895
+  },
+  "U145": {
+    "average_login_hour": 11.582328308207705,
+    "login_deviation": 2.3570099239918183,
+    "normal_devices": [
+      "D-9165",
+      "D-9265",
+      "D-9389",
+      "D-9736",
+      "D-9782",
+      "D-9989"
+    ],
+    "normal_ip_prefixes": [
+      "10.9.62"
+    ],
+    "average_data_usage": 46.89444723618091
+  },
+  "U146": {
+    "average_login_hour": 10.613927469135804,
+    "login_deviation": 2.926452832075903,
+    "normal_devices": [
+      "D-4559",
+      "D-9014",
+      "D-9073",
+      "D-9137",
+      "D-9346",
+      "D-9383",
+      "D-9536",
+      "D-9732",
+      "D-9822",
+      "D-9843",
+      "D-9941"
+    ],
+    "normal_ip_prefixes": [
+      "10.232.30",
+      "10.44.24"
+    ],
+    "average_data_usage": 40.41969907407407
+  },
+  "U147": {
+    "average_login_hour": 11.508961881589618,
+    "login_deviation": 2.3940110071177254,
+    "normal_devices": [
+      "D-8967",
+      "D-9136",
+      "D-9290",
+      "D-9462",
+      "D-9738"
+    ],
+    "normal_ip_prefixes": [
+      "10.209.27",
+      "10.27.2"
+    ],
+    "average_data_usage": 40.66457420924575
+  },
+  "U148": {
+    "average_login_hour": 10.910165794066318,
+    "login_deviation": 2.6173996966457422,
+    "normal_devices": [
+      "D-5573",
+      "D-9014",
+      "D-9145",
+      "D-9254",
+      "D-9433",
+      "D-9908",
+      "D-9929",
+      "D-9939"
+    ],
+    "normal_ip_prefixes": [
+      "10.113.88",
+      "10.240.189"
+    ],
+    "average_data_usage": 55.128743455497386
+  },
+  "U149": {
+    "average_login_hour": 11.31090909090909,
+    "login_deviation": 2.5162188114915387,
+    "normal_devices": [
+      "D-2439",
+      "D-6887",
+      "D-9350",
+      "D-9385",
+      "D-9681",
+      "D-9911"
+    ],
+    "normal_ip_prefixes": [
+      "10.218.93"
+    ],
+    "average_data_usage": 36.572025974025976
+  },
+  "U150": {
+    "average_login_hour": 11.249740259740259,
+    "login_deviation": 2.618534210378366,
+    "normal_devices": [
+      "D-2623",
+      "D-7735",
+      "D-9537",
+      "D-9746",
+      "D-9779",
+      "D-9813",
+      "D-9817",
+      "D-9898",
+      "D-9959"
+    ],
+    "normal_ip_prefixes": [
+      "10.26.243",
+      "10.42.191"
+    ],
+    "average_data_usage": 46.20823376623376
+  },
+  "U151": {
+    "average_login_hour": 11.3575479930192,
+    "login_deviation": 2.828816370165291,
+    "normal_devices": [
+      "D-1486",
+      "D-3426",
+      "D-9171",
+      "D-9497",
+      "D-9655",
+      "D-9700"
+    ],
+    "normal_ip_prefixes": [
+      "10.225.133"
+    ],
+    "average_data_usage": 39.15102094240837
+  },
+  "U152": {
+    "average_login_hour": 11.392227204783257,
+    "login_deviation": 2.4718836091616567,
+    "normal_devices": [
+      "D-9108",
+      "D-9127",
+      "D-9285",
+      "D-9313",
+      "D-9455",
+      "D-9607",
+      "D-9629",
+      "D-9792",
+      "D-9962",
+      "D-9964",
+      "D-9977"
+    ],
+    "normal_ip_prefixes": [
+      "10.129.232",
+      "10.80.114"
+    ],
+    "average_data_usage": 40.93654708520179
+  },
+  "U153": {
+    "average_login_hour": 10.458695652173914,
+    "login_deviation": 2.93377091647413,
+    "normal_devices": [
+      "D-1717",
+      "D-4366",
+      "D-9029",
+      "D-9139",
+      "D-9247",
+      "D-9386",
+      "D-9654"
+    ],
+    "normal_ip_prefixes": [
+      "10.189.209",
+      "10.97.71"
+    ],
+    "average_data_usage": 36.90053140096618
+  },
+  "U154": {
+    "average_login_hour": 10.940100250626568,
+    "login_deviation": 2.5717928907481733,
+    "normal_devices": [
+      "D-5790",
+      "D-8944",
+      "D-9030",
+      "D-9226",
+      "D-9378",
+      "D-9657",
+      "D-9757",
+      "D-9865",
+      "D-9962"
+    ],
+    "normal_ip_prefixes": [
+      "10.83.13"
+    ],
+    "average_data_usage": 44.87864661654136
+  },
+  "U155": {
+    "average_login_hour": 10.79796251018745,
+    "login_deviation": 2.9501688775174704,
+    "normal_devices": [
+      "D-6274",
+      "D-8124",
+      "D-9122",
+      "D-9160",
+      "D-9188",
+      "D-9264",
+      "D-9320",
+      "D-9395",
+      "D-9434",
+      "D-9504",
+      "D-9552",
+      "D-9556"
+    ],
+    "normal_ip_prefixes": [
+      "10.10.3"
+    ],
+    "average_data_usage": 42.61342298288508
+  },
+  "U156": {
+    "average_login_hour": 11.500892857142857,
+    "login_deviation": 2.5634505587949468,
+    "normal_devices": [
+      "D-3160",
+      "D-5244",
+      "D-9050",
+      "D-9512",
+      "D-9572",
+      "D-9726"
+    ],
+    "normal_ip_prefixes": [
+      "10.125.14",
+      "10.198.93"
+    ],
+    "average_data_usage": 48.88198979591837
+  },
+  "U157": {
+    "average_login_hour": 10.60485596707819,
+    "login_deviation": 2.986898338667886,
+    "normal_devices": [
+      "D-2706",
+      "D-5791",
+      "D-9052",
+      "D-9265",
+      "D-9503",
+      "D-9633",
+      "D-9659",
+      "D-9815",
+      "D-9821",
+      "D-9843",
+      "D-9893",
+      "D-9970"
+    ],
+    "normal_ip_prefixes": [
+      "10.144.176"
+    ],
+    "average_data_usage": 28.88567901234568
+  },
+  "U158": {
+    "average_login_hour": 10.871568627450982,
+    "login_deviation": 2.6090565167243365,
+    "normal_devices": [
+      "D-4431",
+      "D-9014",
+      "D-9439",
+      "D-9466",
+      "D-9574",
+      "D-9835"
+    ],
+    "normal_ip_prefixes": [
+      "10.254.39"
+    ],
+    "average_data_usage": 39.7028705882353
+  },
+  "U159": {
+    "average_login_hour": 11.280576441102756,
+    "login_deviation": 2.368065527226588,
+    "normal_devices": [
+      "D-7264",
+      "D-9065",
+      "D-9095",
+      "D-9130",
+      "D-9150",
+      "D-9301",
+      "D-9346",
+      "D-9412",
+      "D-9478",
+      "D-9710",
+      "D-9738",
+      "D-9910",
+      "D-9936"
+    ],
+    "normal_ip_prefixes": [
+      "10.109.144",
+      "10.198.72"
+    ],
+    "average_data_usage": 36.605137844611534
+  },
+  "U160": {
+    "average_login_hour": 11.055770887166235,
+    "login_deviation": 2.766134958947892,
+    "normal_devices": [
+      "D-2889",
+      "D-9073",
+      "D-9180",
+      "D-9216",
+      "D-9279",
+      "D-9420",
+      "D-9685",
+      "D-9901"
+    ],
+    "normal_ip_prefixes": [
+      "10.154.247"
+    ],
+    "average_data_usage": 35.19374677002584
+  },
+  "U161": {
+    "average_login_hour": 11.66231707317073,
+    "login_deviation": 2.5138193535593896,
+    "normal_devices": [
+      "D-2910",
+      "D-9107",
+      "D-9144",
+      "D-9574",
+      "D-9684"
+    ],
+    "normal_ip_prefixes": [
+      "10.31.219"
+    ],
+    "average_data_usage": 43.817707317073165
+  },
+  "U162": {
+    "average_login_hour": 11.32573402417962,
+    "login_deviation": 2.7126473193911247,
+    "normal_devices": [
+      "D-5143",
+      "D-8440",
+      "D-9007",
+      "D-9833"
+    ],
+    "normal_ip_prefixes": [
+      "10.223.61",
+      "10.32.92"
+    ],
+    "average_data_usage": 43.35792746113991
+  },
+  "U163": {
+    "average_login_hour": 11.596770334928229,
+    "login_deviation": 2.452730783025419,
+    "normal_devices": [
+      "D-3836",
+      "D-9021",
+      "D-9180",
+      "D-9627",
+      "D-9632",
+      "D-9659",
+      "D-9719",
+      "D-9950",
+      "D-9965"
+    ],
+    "normal_ip_prefixes": [
+      "10.211.165",
+      "10.47.56"
+    ],
+    "average_data_usage": 43.82834928229665
+  },
+  "U164": {
+    "average_login_hour": 11.00829510703364,
+    "login_deviation": 2.739528273433774,
+    "normal_devices": [
+      "D-4549",
+      "D-9211",
+      "D-9356",
+      "D-9369",
+      "D-9571",
+      "D-9577",
+      "D-9659",
+      "D-9708"
+    ],
+    "normal_ip_prefixes": [
+      "10.201.248",
+      "10.30.47"
+    ],
+    "average_data_usage": 56.67642201834862
+  },
+  "U165": {
+    "average_login_hour": 11.423492063492061,
+    "login_deviation": 2.492384731670446,
+    "normal_devices": [
+      "D-1562",
+      "D-2279",
+      "D-9153",
+      "D-9242",
+      "D-9398",
+      "D-9428",
+      "D-9718",
+      "D-9965"
+    ],
+    "normal_ip_prefixes": [
+      "10.54.119"
+    ],
+    "average_data_usage": 41.052095238095234
+  },
+  "U166": {
+    "average_login_hour": 11.171498127340824,
+    "login_deviation": 2.7654806211336953,
+    "normal_devices": [
+      "D-6038",
+      "D-9113",
+      "D-9252",
+      "D-9522",
+      "D-9748",
+      "D-9798"
+    ],
+    "normal_ip_prefixes": [
+      "10.173.47",
+      "10.57.131"
+    ],
+    "average_data_usage": 42.922292134831466
+  },
+  "U167": {
+    "average_login_hour": 10.528245192307692,
+    "login_deviation": 3.0773680196005917,
+    "normal_devices": [
+      "D-6816",
+      "D-9127",
+      "D-9207",
+      "D-9241",
+      "D-9278",
+      "D-9367",
+      "D-9429",
+      "D-9462",
+      "D-9494",
+      "D-9496",
+      "D-9538",
+      "D-9589",
+      "D-9613",
+      "D-9704",
+      "D-9736",
+      "D-9848"
+    ],
+    "normal_ip_prefixes": [
+      "10.156.47",
+      "10.53.123"
+    ],
+    "average_data_usage": 41.174975961538465
+  },
+  "U168": {
+    "average_login_hour": 10.26062801932367,
+    "login_deviation": 2.9241223832528185,
+    "normal_devices": [
+      "D-5364",
+      "D-6455",
+      "D-9077",
+      "D-9383",
+      "D-9466",
+      "D-9791",
+      "D-9829",
+      "D-9917"
+    ],
+    "normal_ip_prefixes": [
+      "10.10.166",
+      "10.28.230"
+    ],
+    "average_data_usage": 42.06330434782609
+  },
+  "U169": {
+    "average_login_hour": 11.288541666666667,
+    "login_deviation": 2.4458333333333333,
+    "normal_devices": [
+      "D-1773",
+      "D-6103"
+    ],
+    "normal_ip_prefixes": [
+      "10.185.248",
+      "10.57.214"
+    ],
+    "average_data_usage": 31.674399999999995
+  },
+  "U170": {
+    "average_login_hour": 11.17524677296887,
+    "login_deviation": 2.689189380849345,
+    "normal_devices": [
+      "D-2932",
+      "D-8129",
+      "D-9069",
+      "D-9278",
+      "D-9708",
+      "D-9897",
+      "D-9986"
+    ],
+    "normal_ip_prefixes": [
+      "10.55.106"
+    ],
+    "average_data_usage": 38.06847380410023
+  },
+  "U171": {
+    "average_login_hour": 10.599677938808373,
+    "login_deviation": 2.981569776035225,
+    "normal_devices": [
+      "D-9292",
+      "D-9301",
+      "D-9384",
+      "D-9396",
+      "D-9493",
+      "D-9800",
+      "D-9932"
+    ],
+    "normal_ip_prefixes": [
+      "10.230.74",
+      "10.44.49"
+    ],
+    "average_data_usage": 48.39785024154589
+  },
+  "U172": {
+    "average_login_hour": 10.8030081300813,
+    "login_deviation": 2.953156057902043,
+    "normal_devices": [
+      "D-8197",
+      "D-9184",
+      "D-9462",
+      "D-9532",
+      "D-9680",
+      "D-9771",
+      "D-9967"
+    ],
+    "normal_ip_prefixes": [
+      "10.173.188",
+      "10.192.27"
+    ],
+    "average_data_usage": 47.97726829268293
+  },
+  "U173": {
+    "average_login_hour": 11.335289323553383,
+    "login_deviation": 2.798446725370285,
+    "normal_devices": [
+      "D-7275",
+      "D-8337",
+      "D-9004",
+      "D-9040",
+      "D-9511",
+      "D-9561",
+      "D-9702",
+      "D-9862",
+      "D-9882"
+    ],
+    "normal_ip_prefixes": [
+      "10.85.179"
+    ],
+    "average_data_usage": 42.49616136919315
+  },
+  "U174": {
+    "average_login_hour": 10.428399378399376,
+    "login_deviation": 3.194916531280168,
+    "normal_devices": [
+      "D-2605",
+      "D-9175",
+      "D-9456",
+      "D-9510",
+      "D-9562",
+      "D-9837"
+    ],
+    "normal_ip_prefixes": [
+      "10.193.161"
+    ],
+    "average_data_usage": 43.1379020979021
+  },
+  "U175": {
+    "average_login_hour": 11.141731940818104,
+    "login_deviation": 2.581137644949519,
+    "normal_devices": [
+      "D-3996",
+      "D-4381",
+      "D-9005",
+      "D-9092",
+      "D-9346",
+      "D-9541",
+      "D-9756",
+      "D-9873"
+    ],
+    "normal_ip_prefixes": [
+      "10.235.3"
+    ],
+    "average_data_usage": 38.831723237597906
+  },
+  "U176": {
+    "average_login_hour": 11.532051282051283,
+    "login_deviation": 2.5809007232084156,
+    "normal_devices": [
+      "D-8335",
+      "D-9026",
+      "D-9113",
+      "D-9160",
+      "D-9224",
+      "D-9355",
+      "D-9424",
+      "D-9564",
+      "D-9658",
+      "D-9660",
+      "D-9788",
+      "D-9807"
+    ],
+    "normal_ip_prefixes": [
+      "10.232.231"
+    ],
+    "average_data_usage": 46.65851282051282
+  },
+  "U177": {
+    "average_login_hour": 11.145012165450122,
+    "login_deviation": 2.7700197133571316,
+    "normal_devices": [
+      "D-1261",
+      "D-3029",
+      "D-9052",
+      "D-9456",
+      "D-9488",
+      "D-9696",
+      "D-9868",
+      "D-9895",
+      "D-9906"
+    ],
+    "normal_ip_prefixes": [
+      "10.154.11",
+      "10.188.75"
+    ],
+    "average_data_usage": 32.89978102189781
+  },
+  "U178": {
+    "average_login_hour": 11.51720804331013,
+    "login_deviation": 2.344236949628824,
+    "normal_devices": [
+      "D-6633",
+      "D-9320",
+      "D-9335",
+      "D-9406",
+      "D-9449",
+      "D-9464",
+      "D-9497",
+      "D-9572"
+    ],
+    "normal_ip_prefixes": [
+      "10.128.87",
+      "10.177.23"
+    ],
+    "average_data_usage": 36.245591647331786
+  },
+  "U179": {
+    "average_login_hour": 10.893679458239276,
+    "login_deviation": 2.665601523234938,
+    "normal_devices": [
+      "D-8138",
+      "D-9212",
+      "D-9521",
+      "D-9627",
+      "D-9782"
+    ],
+    "normal_ip_prefixes": [
+      "10.68.188",
+      "10.9.83"
+    ],
+    "average_data_usage": 43.332595936794576
+  },
+  "U180": {
+    "average_login_hour": 10.73452380952381,
+    "login_deviation": 2.744777265745008,
+    "normal_devices": [
+      "D-5853",
+      "D-9291",
+      "D-9317",
+      "D-9515",
+      "D-9556",
+      "D-9596"
+    ],
+    "normal_ip_prefixes": [
+      "10.122.212",
+      "10.155.43"
+    ],
+    "average_data_usage": 51.317672811059914
+  },
+  "U181": {
+    "average_login_hour": 11.655919395465993,
+    "login_deviation": 2.650919680982685,
+    "normal_devices": [
+      "D-8956",
+      "D-9176",
+      "D-9697",
+      "D-9973"
+    ],
+    "normal_ip_prefixes": [
+      "10.169.164",
+      "10.95.48"
+    ],
+    "average_data_usage": 43.269269521410585
+  },
+  "U182": {
+    "average_login_hour": 10.56616982836495,
+    "login_deviation": 3.1364188962576165,
+    "normal_devices": [
+      "D-4494",
+      "D-9133",
+      "D-9571",
+      "D-9705",
+      "D-9889"
+    ],
+    "normal_ip_prefixes": [
+      "10.180.142"
+    ],
+    "average_data_usage": 43.12149051490515
+  },
+  "U183": {
+    "average_login_hour": 10.842254663422548,
+    "login_deviation": 3.037546150764756,
+    "normal_devices": [
+      "D-1796",
+      "D-9021",
+      "D-9132",
+      "D-9204",
+      "D-9206",
+      "D-9523",
+      "D-9738",
+      "D-9902",
+      "D-9991"
+    ],
+    "normal_ip_prefixes": [
+      "10.138.169"
+    ],
+    "average_data_usage": 42.848832116788316
+  },
+  "U184": {
+    "average_login_hour": 10.41793349168646,
+    "login_deviation": 3.0665904991884876,
+    "normal_devices": [
+      "D-3269",
+      "D-8106",
+      "D-9021",
+      "D-9040",
+      "D-9069",
+      "D-9475",
+      "D-9719",
+      "D-9799",
+      "D-9810"
+    ],
+    "normal_ip_prefixes": [
+      "10.197.151",
+      "10.45.219"
+    ],
+    "average_data_usage": 46.58406175771972
+  },
+  "U185": {
+    "average_login_hour": 10.635301204819278,
+    "login_deviation": 3.032829922098031,
+    "normal_devices": [
+      "D-5401",
+      "D-9216",
+      "D-9392",
+      "D-9431",
+      "D-9516",
+      "D-9577",
+      "D-9680"
+    ],
+    "normal_ip_prefixes": [
+      "10.214.151",
+      "10.43.219"
+    ],
+    "average_data_usage": 37.306506024096386
+  },
+  "U186": {
+    "average_login_hour": 10.4225768321513,
+    "login_deviation": 2.9146991264691575,
+    "normal_devices": [
+      "D-4279",
+      "D-4473",
+      "D-9380",
+      "D-9490",
+      "D-9586",
+      "D-9665",
+      "D-9749",
+      "D-9806"
+    ],
+    "normal_ip_prefixes": [
+      "10.142.5",
+      "10.25.239"
+    ],
+    "average_data_usage": 40.99664302600473
+  },
+  "U187": {
+    "average_login_hour": 10.941666666666666,
+    "login_deviation": 2.8850331674958545,
+    "normal_devices": [
+      "D-3224",
+      "D-5558",
+      "D-9371",
+      "D-9478",
+      "D-9530",
+      "D-9618"
+    ],
+    "normal_ip_prefixes": [
+      "10.96.190"
+    ],
+    "average_data_usage": 37.29512437810945
+  },
+  "U188": {
+    "average_login_hour": 10.93943278943279,
+    "login_deviation": 2.82272627657243,
+    "normal_devices": [
+      "D-4790",
+      "D-9041",
+      "D-9348",
+      "D-9419",
+      "D-9484",
+      "D-9964",
+      "D-9988"
+    ],
+    "normal_ip_prefixes": [
+      "10.161.145"
+    ],
+    "average_data_usage": 44.53032634032635
+  },
+  "U189": {
+    "average_login_hour": 10.667651888341542,
+    "login_deviation": 3.0163625259854245,
+    "normal_devices": [
+      "D-5003",
+      "D-9013",
+      "D-9119",
+      "D-9150",
+      "D-9228",
+      "D-9531",
+      "D-9722",
+      "D-9804",
+      "D-9995"
+    ],
+    "normal_ip_prefixes": [
+      "10.172.176"
+    ],
+    "average_data_usage": 40.00992610837438
+  },
+  "U190": {
+    "average_login_hour": 10.598904538341158,
+    "login_deviation": 3.115508386783927,
+    "normal_devices": [
+      "D-2009",
+      "D-9051",
+      "D-9184",
+      "D-9440",
+      "D-9493",
+      "D-9651",
+      "D-9673"
+    ],
+    "normal_ip_prefixes": [
+      "10.131.30",
+      "10.83.95"
+    ],
+    "average_data_usage": 40.08105633802817
+  },
+  "U191": {
+    "average_login_hour": 10.779670781893003,
+    "login_deviation": 2.8386672763298284,
+    "normal_devices": [
+      "D-7648",
+      "D-8052",
+      "D-9094",
+      "D-9190",
+      "D-9563",
+      "D-9893"
+    ],
+    "normal_ip_prefixes": [
+      "10.123.93"
+    ],
+    "average_data_usage": 41.48079012345679
+  },
+  "U192": {
+    "average_login_hour": 11.226948590381427,
+    "login_deviation": 2.766380782653895,
+    "normal_devices": [
+      "D-2988",
+      "D-7318",
+      "D-9030",
+      "D-9267",
+      "D-9819"
+    ],
+    "normal_ip_prefixes": [
+      "10.213.124",
+      "10.26.162"
+    ],
+    "average_data_usage": 35.4131592039801
+  },
+  "U193": {
+    "average_login_hour": 10.521717171717171,
+    "login_deviation": 2.937766946857856,
+    "normal_devices": [
+      "D-8656",
+      "D-9086",
+      "D-9208",
+      "D-9221",
+      "D-9861"
+    ],
+    "normal_ip_prefixes": [
+      "10.155.95",
+      "10.96.88"
+    ],
+    "average_data_usage": 40.33615384615384
+  },
+  "U194": {
+    "average_login_hour": 10.83739316239316,
+    "login_deviation": 2.8515581854043393,
+    "normal_devices": [
+      "D-3146",
+      "D-9190",
+      "D-9563",
+      "D-9573",
+      "D-9839",
+      "D-9942"
+    ],
+    "normal_ip_prefixes": [
+      "10.39.22",
+      "10.44.209"
+    ],
+    "average_data_usage": 43.77592307692307
+  },
+  "U195": {
+    "average_login_hour": 11.589593114241,
+    "login_deviation": 2.5499805300241722,
+    "normal_devices": [
+      "D-7929",
+      "D-9258",
+      "D-9285",
+      "D-9455",
+      "D-9533",
+      "D-9703",
+      "D-9796",
+      "D-9881"
+    ],
+    "normal_ip_prefixes": [
+      "10.98.246"
+    ],
+    "average_data_usage": 33.959107981220654
+  },
+  "U196": {
+    "average_login_hour": 11.246724709784411,
+    "login_deviation": 2.4996580117653853,
+    "normal_devices": [
+      "D-2871",
+      "D-4068",
+      "D-9024",
+      "D-9054",
+      "D-9690",
+      "D-9907",
+      "D-9985"
+    ],
+    "normal_ip_prefixes": [
+      "10.132.213",
+      "10.181.60"
+    ],
+    "average_data_usage": 36.12009950248756
+  },
+  "U197": {
+    "average_login_hour": 11.708728070175438,
+    "login_deviation": 2.4475960295475527,
+    "normal_devices": [
+      "D-1714",
+      "D-4044",
+      "D-9100",
+      "D-9517",
+      "D-9629",
+      "D-9637",
+      "D-9815"
+    ],
+    "normal_ip_prefixes": [
+      "10.155.69"
+    ],
+    "average_data_usage": 36.53742105263157
+  },
+  "U198": {
+    "average_login_hour": 10.105581576893051,
+    "login_deviation": 3.046838590313847,
+    "normal_devices": [
+      "D-9003",
+      "D-9224",
+      "D-9235",
+      "D-9247",
+      "D-9344",
+      "D-9357",
+      "D-9396"
+    ],
+    "normal_ip_prefixes": [
+      "10.206.208",
+      "10.92.199"
+    ],
+    "average_data_usage": 46.07843091334895
+  },
+  "U199": {
+    "average_login_hour": 10.646313725490197,
+    "login_deviation": 3.348513217993079,
+    "normal_devices": [
+      "D-2604",
+      "D-3009",
+      "D-9043",
+      "D-9615"
+    ],
+    "normal_ip_prefixes": [
+      "10.81.209"
+    ],
+    "average_data_usage": 39.13762352941176
+  },
+  "U200": {
+    "average_login_hour": 10.502063106796117,
+    "login_deviation": 2.8330401467307635,
+    "normal_devices": [
+      "D-6347",
+      "D-6775",
+      "D-9029",
+      "D-9263",
+      "D-9441",
+      "D-9660",
+      "D-9847"
+    ],
+    "normal_ip_prefixes": [
+      "10.232.108",
+      "10.96.246"
+    ],
+    "average_data_usage": 35.48623786407767
+  }
+}
