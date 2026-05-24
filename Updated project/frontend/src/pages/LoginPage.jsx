@@ -6,6 +6,7 @@ import { useAuth } from '../context/AuthContext';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { ThemeToggle } from '../components/ui/ThemeToggle';
+import { api } from '../services/api';
 
 export function LoginPage() {
   const { isAuthenticated, login } = useAuth();
@@ -13,8 +14,34 @@ export function LoginPage() {
   const location = useLocation();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [captcha, setCaptcha] = useState(null);
+  const [captchaAnswer, setCaptchaAnswer] = useState('');
+  const [captchaLoading, setCaptchaLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
+
+  const loadCaptcha = async () => {
+    setCaptchaLoading(true);
+    try {
+      const currentChallenge = captcha?.challenge;
+      let challenge = await api.getCaptcha();
+      for (let attempt = 0; attempt < 2 && challenge.challenge === currentChallenge; attempt += 1) {
+        challenge = await api.getCaptcha();
+      }
+      setCaptcha(challenge);
+      setCaptchaAnswer('');
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Unable to load captcha.';
+      setCaptcha(null);
+      setError(message === 'Not Found' ? 'Captcha endpoint not found. Restart the updated backend.' : message);
+    } finally {
+      setCaptchaLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadCaptcha();
+  }, []);
 
   useEffect(() => {
     if (isAuthenticated) {
@@ -28,11 +55,15 @@ export function LoginPage() {
     setSubmitting(true);
     setError('');
     try {
-      await login(email, password);
+      await login(email, password, {
+        token: captcha?.captcha_token,
+        answer: captchaAnswer,
+      });
       const redirectTo = location.state?.from?.pathname || '/dashboard';
       navigate(redirectTo, { replace: true });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to sign in.');
+      loadCaptcha();
     } finally {
       setSubmitting(false);
     }
@@ -68,15 +99,47 @@ export function LoginPage() {
             <span className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-slate-500">
               <Mail size={14} /> Email
             </span>
-            <Input value={email} onChange={(e) => setEmail(e.target.value)} type="email" required />
+            <Input
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              type="email"
+              autoComplete="username"
+              placeholder="Enter your user name/UserID/Email"
+              required
+            />
           </label>
 
           <label className="block space-y-2">
             <span className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-slate-500">
               <Lock size={14} /> Password
             </span>
-            <Input value={password} onChange={(e) => setPassword(e.target.value)} type="password" required />
+            <Input
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              type="password"
+              autoComplete="current-password"
+              placeholder="Enter the password"
+              required
+            />
           </label>
+
+          <div className="rounded-xl2 border border-primaryA/20 bg-primaryA/10 p-3">
+            <div className="grid gap-3 sm:grid-cols-[1fr_110px_auto] sm:items-end">
+              <label className="block space-y-2">
+                <span className="text-xs uppercase tracking-[0.16em] text-slate-500">Captcha</span>
+                <div className="rounded-xl border border-slate-200/70 px-3 py-2 font-mono text-base font-semibold text-slate-800">
+                  {captchaLoading ? 'Loading...' : `${captcha?.challenge || '--'} = ?`}
+                </div>
+              </label>
+              <label className="block space-y-2">
+                <span className="text-xs uppercase tracking-[0.16em] text-slate-500">Answer</span>
+                <Input value={captchaAnswer} onChange={(e) => setCaptchaAnswer(e.target.value)} inputMode="numeric" required />
+              </label>
+              <Button type="button" variant="secondary" onClick={loadCaptcha} disabled={captchaLoading || submitting}>
+                Refresh
+              </Button>
+            </div>
+          </div>
 
           {error ? (
             <div className="rounded-xl2 border border-danger/20 bg-danger/10 px-3 py-2 text-sm text-danger">{error}</div>
@@ -87,7 +150,7 @@ export function LoginPage() {
             animate={{ scale: submitting ? 0.995 : 1 }}
             transition={{ duration: 0.25 }}
           >
-            <Button type="submit" className="w-full" disabled={submitting}>
+            <Button type="submit" className="w-full" disabled={submitting || captchaLoading || !captcha?.captcha_token}>
               <span className="inline-flex items-center gap-2">
                 {submitting ? (
                   <>

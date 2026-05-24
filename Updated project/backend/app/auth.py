@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import threading
 import time
+import secrets
+import string
 from datetime import datetime, timedelta, timezone
 
 from fastapi import Depends, HTTPException, status
@@ -20,7 +22,7 @@ from app.config import (
 from app.database import SessionLocal, get_db, initialize_database
 from app.models import User
 
-ALLOWED_ROLES = {"admin", "analyst"}
+ALLOWED_ROLES = {"admin", "analyst", "user"}
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 fallback_pwd_context = CryptContext(schemes=["pbkdf2_sha256"], deprecated="auto")
@@ -28,6 +30,11 @@ _http_bearer = HTTPBearer(auto_error=False)
 
 _rate_lock = threading.RLock()
 _login_attempts: dict[str, list[float]] = {}
+
+CAPTCHA_TTL_SECONDS = 180
+CAPTCHA_CODE_LENGTH = 6
+_captcha_lock = threading.RLock()
+_captcha_challenges: dict[str, dict[str, object]] = {}
 
 
 def hash_password(password: str) -> str:
@@ -55,6 +62,7 @@ def seed_users(db: Session) -> None:
     defaults = [
         ("admin@system.com", "admin123", "admin"),
         ("analyst@system.com", "analyst123", "analyst"),
+        ("user@system.com", "user12345", "user"),
     ]
 
     if db.query(User).count() == 0:
@@ -130,6 +138,59 @@ def _clear_attempts(client_key: str) -> None:
     with _rate_lock:
         if client_key in _login_attempts:
             del _login_attempts[client_key]
+
+
+def _random_captcha_token() -> str:
+    alphabet = string.ascii_letters + string.digits
+    return "".join(secrets.choice(alphabet) for _ in range(32))
+
+
+def _prune_captchas() -> None:
+    now = time.time()
+    expired = [
+        token
+        for token, challenge in _captcha_challenges.items()
+        if float(challenge.get("expires_at", 0)) <= now
+    ]
+    for token in expired:
+        del _captcha_challenges[token]
+
+
+def create_captcha_challenge() -> dict[str, object]:
+    left = secrets.randbelow(9) + 1
+    right = secrets.randbelow(9) + 1
+    answer = str(left + right)
+    token = _random_captcha_token()
+    expires_at = time.time() + CAPTCHA_TTL_SECONDS
+
+    with _captcha_lock:
+        _prune_captchas()
+        _captcha_challenges[token] = {
+            "answer": answer,
+            "expires_at": expires_at,
+        }
+
+    return {
+        "captcha_token": token,
+        "challenge": f"{left} + {right}",
+        "expires_in": CAPTCHA_TTL_SECONDS,
+    }
+
+
+def verify_captcha(captcha_token: str | None, captcha_answer: str | None) -> bool:
+    if not captcha_token or not captcha_answer:
+        return False
+
+    with _captcha_lock:
+        _prune_captchas()
+        challenge = _captcha_challenges.pop(captcha_token, None)
+
+    if challenge is None:
+        return False
+
+    expected = str(challenge.get("answer", "")).strip()
+    submitted = str(captcha_answer).strip()
+    return secrets.compare_digest(expected, submitted)
 
 
 def authenticate_user(db: Session, email: str, password: str, client_key: str | None = None) -> User | None:

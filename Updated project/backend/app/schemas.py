@@ -8,6 +8,14 @@ from pydantic import BaseModel, Field
 class LoginRequest(BaseModel):
     email: str
     password: str = Field(min_length=8, max_length=128)
+    captcha_token: str = Field(min_length=16, max_length=128)
+    captcha_answer: str = Field(min_length=1, max_length=12)
+
+
+class CaptchaResponse(BaseModel):
+    captcha_token: str
+    challenge: str
+    expires_in: int
 
 
 class AuthUser(BaseModel):

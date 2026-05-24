@@ -2,15 +2,26 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Request
+import asyncio
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, WebSocket, WebSocketDisconnect
 from sqlalchemy.orm import Session
 
-from app.auth import authenticate_user, create_access_token, get_current_user, require_any_role, require_role
+from app.auth import (
+    authenticate_user,
+    create_access_token,
+    create_captcha_challenge,
+    get_current_user,
+    require_any_role,
+    require_role,
+    verify_captcha,
+)
 from app.database import get_db
 from app.models import User
 from app.schemas import (
     AnomaliesResponse,
     AuthUser,
+    CaptchaResponse,
     LoginRequest,
     LoginResponse,
     RiskSummaryResponse,
@@ -28,6 +39,10 @@ router = APIRouter(prefix="", tags=["ueba"])
 
 def _service(request: Request):
     return request.app.state.service
+
+
+def _vortex(request: Request):
+    return request.app.state.vortex
 
 
 def _to_user_summary(record: dict) -> UserSummary:
@@ -53,11 +68,19 @@ def _to_user_summary(record: dict) -> UserSummary:
     )
 
 
+@router.get("/auth/captcha", response_model=CaptchaResponse)
+def get_login_captcha() -> CaptchaResponse:
+    return CaptchaResponse(**create_captcha_challenge())
+
+
 @router.post("/auth/login", response_model=LoginResponse)
 @router.post("/login", response_model=LoginResponse)
 def login(payload: LoginRequest, request: Request, db: Session = Depends(get_db)) -> LoginResponse:
     email = payload.email.strip().lower()
     client_ip = request.client.host if request.client else "unknown"
+    if not verify_captcha(payload.captcha_token, payload.captcha_answer):
+        raise HTTPException(status_code=400, detail="Invalid or expired captcha")
+
     user = authenticate_user(db=db, email=email, password=payload.password, client_key=client_ip)
     if user is None:
         raise HTTPException(status_code=401, detail="Invalid credentials")
@@ -160,3 +183,87 @@ def simulate_attack(
 ) -> SimulateAttackResponse:
     result = _service(request).simulate_attack(payload.user_id)
     return SimulateAttackResponse(**result)
+
+
+@router.get("/vortex/dashboard")
+def vortex_dashboard(
+    request: Request,
+    current_user: User = Depends(require_any_role(["admin", "analyst", "user"])),
+) -> dict:
+    return _vortex(request).dashboard()
+
+
+@router.get("/vortex/users/{user_id}")
+def vortex_user_detail(
+    user_id: str,
+    request: Request,
+    current_user: User = Depends(require_any_role(["admin", "analyst", "user"])),
+) -> dict:
+    detail = _vortex(request).user_detail(user_id)
+    if detail is None:
+        raise HTTPException(status_code=404, detail="User not found")
+    return detail
+
+
+@router.get("/vortex/analytics")
+def vortex_analytics(
+    request: Request,
+    current_user: User = Depends(require_any_role(["admin", "analyst"])),
+) -> dict:
+    return _vortex(request).analytics()
+
+
+@router.post("/vortex/simulate")
+def vortex_simulate(
+    payload: dict,
+    request: Request,
+    current_user: User = Depends(require_role("admin")),
+) -> dict:
+    return _vortex(request).simulate(
+        user_id=payload.get("user_id"),
+        attack_type=payload.get("attack_type"),
+    )
+
+
+@router.post("/vortex/alerts/{alert_id}/convert")
+def vortex_convert_alert_to_incident(
+    alert_id: str,
+    request: Request,
+    current_user: User = Depends(require_role("admin")),
+) -> dict:
+    result = _vortex(request).convert_alert_to_incident(alert_id)
+    if result is None:
+        raise HTTPException(status_code=404, detail="Alert not found")
+    return result
+
+
+@router.patch("/vortex/incidents/{incident_id}/status")
+def vortex_update_incident_status(
+    incident_id: str,
+    payload: dict,
+    request: Request,
+    current_user: User = Depends(require_role("admin")),
+) -> dict:
+    try:
+        incident = _vortex(request).update_incident_status(
+            incident_id=incident_id,
+            status=str(payload.get("status", "")),
+            notes=payload.get("notes"),
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    if incident is None:
+        raise HTTPException(status_code=404, detail="Incident not found")
+    return incident
+
+
+@router.websocket("/ws/alerts")
+async def vortex_alerts_socket(websocket: WebSocket) -> None:
+    await websocket.accept()
+    try:
+        while True:
+            dashboard = websocket.app.state.vortex.dashboard()
+            await websocket.send_json({"type": "alerts", "items": dashboard["alerts"][:5]})
+            await asyncio.sleep(5)
+    except WebSocketDisconnect:
+        return

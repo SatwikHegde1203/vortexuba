@@ -27,7 +27,10 @@ def _migrate_legacy_users_table(db_path: Path) -> None:
     cols = {col["name"] for col in inspector.get_columns("users")}
     expected = {"id", "email", "password_hash", "role", "created_at"}
     if expected.issubset(cols):
-        return
+        with engine.begin() as conn:
+            ddl = conn.execute(text("SELECT sql FROM sqlite_master WHERE type='table' AND name='users'")).scalar() or ""
+        if "role IN ('admin', 'analyst')" not in ddl:
+            return
 
     legacy_name = f"analytics_users_legacy_{int(time.time())}"
     with engine.begin() as conn:

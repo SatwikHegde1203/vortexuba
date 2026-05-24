@@ -16,11 +16,12 @@ if str(BACKEND_DIR) not in sys.path:
 from app.api import router
 from app.auth import initialize_auth_database
 from app.service import InsiderThreatService
+from app.vortex_service import VortexUBAService
 
 app = FastAPI(
-    title="Insider Threat Detection API",
-    description="FastAPI backend for UEBA analytics, anomaly detection, peer scoring, and simulation.",
-    version="1.0.0",
+    title="VortexUBA Insider Threat Detection API",
+    description="Production-oriented FastAPI backend for VortexUBA UEBA analytics, JWT auth, simulation, and live SOC alerts.",
+    version="2.0.0",
 )
 
 app.add_middleware(
@@ -36,11 +37,12 @@ app.add_middleware(
 def startup() -> None:
     initialize_auth_database()
     app.state.service = InsiderThreatService()
+    app.state.vortex = VortexUBAService()
 
 
 @app.get("/health")
 def health() -> dict:
-    return {"status": "ok"}
+    return {"status": "ok", "product": "VortexUBA"}
 
 
 app.include_router(router)

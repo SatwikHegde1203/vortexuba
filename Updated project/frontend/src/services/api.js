@@ -1,4 +1,6 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000';
+const API_BASES = import.meta.env.VITE_API_BASE_URL
+  ? [import.meta.env.VITE_API_BASE_URL]
+  : ['http://127.0.0.1:8001', 'http://127.0.0.1:8000'];
 
 const AUTH_KEYS = {
   token: 'token',
@@ -40,30 +42,42 @@ async function request(path, options = {}) {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  let res;
-  try {
-    res = await fetch(`${API_BASE}${path}`, {
-      headers,
-      ...options,
-    });
-  } catch {
-    throw new Error('Unable to connect to backend. Start FastAPI server and try again.');
-  }
+  let lastError = null;
+  for (const apiBase of API_BASES) {
+    let res;
+    try {
+      res = await fetch(`${apiBase}${path}`, {
+        headers,
+        ...options,
+      });
+    } catch {
+      lastError = new Error('Unable to connect to backend. Start FastAPI server and try again.');
+      continue;
+    }
 
-  if (!res.ok) {
+    if (res.ok) {
+      return res.json();
+    }
+
+    if (res.status === 404 && API_BASES.length > 1) {
+      lastError = new Error('Not Found');
+      continue;
+    }
+
     if (res.status === 401) {
       clearStoredAuth();
     }
     const text = await res.text();
+    let parsed;
     try {
-      const parsed = JSON.parse(text);
-      throw new Error(parsed.detail || `Request failed with ${res.status}`);
+      parsed = JSON.parse(text);
     } catch {
       throw new Error(text || `Request failed with ${res.status}`);
     }
+    throw new Error(parsed.detail || `Request failed with ${res.status}`);
   }
 
-  return res.json();
+  throw lastError || new Error('Unable to connect to backend. Start FastAPI server and try again.');
 }
 
 export const api = {
@@ -72,6 +86,9 @@ export const api = {
       method: 'POST',
       body: JSON.stringify(payload),
     });
+  },
+  getCaptcha() {
+    return request(`/auth/captcha?t=${Date.now()}`, { cache: 'no-store' });
   },
   getCurrentUser() {
     return request('/auth/me');
@@ -110,6 +127,30 @@ export const api = {
     return request('/simulate-attack', {
       method: 'POST',
       body: JSON.stringify(payload),
+    });
+  },
+  getVortexDashboard() {
+    return request('/vortex/dashboard');
+  },
+  getVortexUser(userId) {
+    return request(`/vortex/users/${userId}`);
+  },
+  triggerSimulation(payload = {}) {
+    return request('/vortex/simulate', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+  updateIncidentStatus(incidentId, payload = {}) {
+    return request(`/vortex/incidents/${incidentId}/status`, {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    });
+  },
+  convertAlertToIncident(alertId) {
+    return request(`/vortex/alerts/${alertId}/convert`, {
+      method: 'POST',
+      body: JSON.stringify({}),
     });
   },
 };

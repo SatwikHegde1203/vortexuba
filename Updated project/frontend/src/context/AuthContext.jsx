@@ -63,8 +63,13 @@ export function AuthProvider({ children }) {
     };
   }, []);
 
-  const login = async (email, password) => {
-    const response = await api.login({ email, password });
+  const login = async (email, password, captcha = {}) => {
+    const response = await api.login({
+      email,
+      password,
+      captcha_token: captcha.token,
+      captcha_answer: captcha.answer,
+    });
     setStoredAuth(response);
     setSession({
       token: response.access_token,
